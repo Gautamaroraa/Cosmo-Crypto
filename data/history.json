@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-11-29T10:53:31Z",
+    "generated_at": "2026-11-29T19:01:18Z",
     "total_days": 191,
     "version": "1.0"
   },
@@ -9,15 +9,15 @@
     "days_with_outcomes": 190,
     "overall_accuracy_pct": null,
     "sector_avg_scores": {
-      "L1": 61.8,
-      "DeFi": 60.7,
+      "L1": 61.7,
+      "DeFi": 60.5,
       "Payments": 60.5,
-      "Meme": 60.1,
+      "Meme": 59.8,
       "L2": 59.6,
-      "Gaming": 58.7,
-      "Emerging": 57.8,
+      "Gaming": 58.6,
+      "Emerging": 57.6,
       "Infra": 57.0,
-      "AI": 56.7
+      "AI": 56.5
     },
     "moon_phase_accuracy": {},
     "day_ruler_accuracy": {},
@@ -26,7 +26,7 @@
       "medium": null,
       "low": null
     },
-    "generated_at": "2026-11-29T10:53:31Z"
+    "generated_at": "2026-11-29T19:01:18Z"
   },
   "anomalies": [
     {
@@ -41262,10 +41262,10 @@
       "date": "2026-11-29",
       "day_cosmo_score": 31.8,
       "market_direction": "Bearish",
-      "volatility_bias": "Low",
+      "volatility_bias": "Medium",
       "risk_level": "High",
-      "strongest_sector": "AI",
-      "weakest_sector": "L2",
+      "strongest_sector": "Meme",
+      "weakest_sector": "Payments",
       "moon_phase": "Waning Gibbous",
       "moon_phase_emoji": "\ud83c\udf16",
       "day_ruler": "Sun",
@@ -41325,42 +41325,48 @@
       "conjunctions": [
         {
           "planets": [
+            "Moon",
+            "Jupiter"
+          ],
+          "orb": 7.87
+        },
+        {
+          "planets": [
+            "Moon",
+            "Ketu"
+          ],
+          "orb": 5.68
+        },
+        {
+          "planets": [
             "Mars",
             "Jupiter"
           ],
-          "orb": 4.63
+          "orb": 4.74
         },
         {
           "planets": [
             "Mars",
             "Ketu"
           ],
-          "orb": 6.79
+          "orb": 6.93
         },
         {
           "planets": [
             "Jupiter",
             "Ketu"
           ],
-          "orb": 2.16
+          "orb": 2.19
         }
       ],
       "aspects": [
         {
           "planets": [
             "Sun",
-            "Moon"
-          ],
-          "aspect": "Trine",
-          "orb": 6.86
-        },
-        {
-          "planets": [
-            "Sun",
             "Mars"
           ],
           "aspect": "Square",
-          "orb": 5.87
+          "orb": 6.09
         },
         {
           "planets": [
@@ -41368,7 +41374,7 @@
             "Saturn"
           ],
           "aspect": "Trine",
-          "orb": 0.83
+          "orb": 0.48
         },
         {
           "planets": [
@@ -41376,15 +41382,15 @@
             "Mercury"
           ],
           "aspect": "Square",
-          "orb": 5.74
+          "orb": 1.43
         },
         {
           "planets": [
             "Moon",
-            "Saturn"
+            "Rahu"
           ],
-          "aspect": "Trine",
-          "orb": 6.03
+          "aspect": "Opposition",
+          "orb": 5.68
         },
         {
           "planets": [
@@ -41392,7 +41398,7 @@
             "Venus"
           ],
           "aspect": "Sextile",
-          "orb": 4.19
+          "orb": 4.14
         },
         {
           "planets": [
@@ -41400,7 +41406,7 @@
             "Rahu"
           ],
           "aspect": "Opposition",
-          "orb": 6.79
+          "orb": 6.93
         },
         {
           "planets": [
@@ -41408,7 +41414,7 @@
             "Jupiter"
           ],
           "aspect": "Square",
-          "orb": 6.9
+          "orb": 6.43
         },
         {
           "planets": [
@@ -41416,7 +41422,7 @@
             "Rahu"
           ],
           "aspect": "Square",
-          "orb": 4.74
+          "orb": 4.24
         },
         {
           "planets": [
@@ -41424,7 +41430,7 @@
             "Ketu"
           ],
           "aspect": "Square",
-          "orb": 4.74
+          "orb": 4.24
         },
         {
           "planets": [
@@ -41432,7 +41438,7 @@
             "Venus"
           ],
           "aspect": "Sextile",
-          "orb": 0.44
+          "orb": 0.6
         },
         {
           "planets": [
@@ -41440,7 +41446,7 @@
             "Rahu"
           ],
           "aspect": "Opposition",
-          "orb": 2.16
+          "orb": 2.19
         },
         {
           "planets": [
@@ -41448,7 +41454,7 @@
             "Rahu"
           ],
           "aspect": "Trine",
-          "orb": 2.6
+          "orb": 2.79
         },
         {
           "planets": [
@@ -41456,7 +41462,7 @@
             "Ketu"
           ],
           "aspect": "Sextile",
-          "orb": 2.6
+          "orb": 2.79
         },
         {
           "planets": [
@@ -41469,31 +41475,31 @@
       ],
       "breadth_ratio": 0.0,
       "advancing": 0,
-      "declining": 1295,
+      "declining": 1328,
       "top_sectors": [
         {
-          "name": "AI",
-          "cosmo_score": 66.4,
-          "astro_bias": "Neutral"
-        },
-        {
-          "name": "Gaming",
-          "cosmo_score": 63.5,
-          "astro_bias": "Neutral"
-        },
-        {
           "name": "Meme",
-          "cosmo_score": 59.4,
+          "cosmo_score": 42.3,
+          "astro_bias": "Neutral"
+        },
+        {
+          "name": "L1",
+          "cosmo_score": 40.7,
+          "astro_bias": "Neutral"
+        },
+        {
+          "name": "AI",
+          "cosmo_score": 40.5,
+          "astro_bias": "Neutral"
+        },
+        {
+          "name": "Emerging",
+          "cosmo_score": 40.0,
           "astro_bias": "Neutral"
         },
         {
           "name": "DeFi",
-          "cosmo_score": 58.8,
-          "astro_bias": "Neutral"
-        },
-        {
-          "name": "Payments",
-          "cosmo_score": 53.7,
+          "cosmo_score": 39.6,
           "astro_bias": "Neutral"
         }
       ],
@@ -41503,7 +41509,7 @@
         "Moon moving Cancer to Virgo within 3 days",
         "Waning Gibbous - Distribution phase. Take profits.",
         "Day of Sun - favors L1, Infra",
-        "High funding rates: ENJ, KSM, SKYAI \u2014 longs crowded"
+        "High funding rates: LISTA, LIGHT, MON \u2014 longs crowded"
       ],
       "nifty50": null,
       "nifty50_change_pct": null,
