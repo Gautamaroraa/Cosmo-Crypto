@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-11-30T01:15:23Z",
+    "generated_at": "2026-11-30T09:57:00Z",
     "total_days": 192,
     "version": "1.0"
   },
@@ -11,7 +11,7 @@
     "sector_avg_scores": {
       "L1": 61.7,
       "DeFi": 60.5,
-      "Payments": 60.4,
+      "Payments": 60.5,
       "Meme": 59.8,
       "L2": 59.6,
       "Gaming": 58.6,
@@ -26,7 +26,7 @@
       "medium": null,
       "low": null
     },
-    "generated_at": "2026-11-30T01:15:23Z"
+    "generated_at": "2026-11-30T09:57:00Z"
   },
   "anomalies": [
     {
@@ -41528,8 +41528,8 @@
       "market_direction": "Bearish",
       "volatility_bias": "Low",
       "risk_level": "High",
-      "strongest_sector": "Meme",
-      "weakest_sector": "L1",
+      "strongest_sector": "L1",
+      "weakest_sector": "Payments",
       "moon_phase": "Waning Gibbous",
       "moon_phase_emoji": "\ud83c\udf16",
       "day_ruler": "Moon",
@@ -41546,8 +41546,8 @@
           "retrograde": false
         },
         "Moon": {
-          "rashi": "Cancer",
-          "nakshatra": "Ashlesha",
+          "rashi": "Leo",
+          "nakshatra": "Magha",
           "retrograde": false
         },
         "Mars": {
@@ -41590,37 +41590,44 @@
         {
           "planets": [
             "Moon",
+            "Mars"
+          ],
+          "orb": 4.17
+        },
+        {
+          "planets": [
+            "Moon",
             "Jupiter"
           ],
-          "orb": 4.24
+          "orb": 0.78
         },
         {
           "planets": [
             "Moon",
             "Ketu"
           ],
-          "orb": 2.02
+          "orb": 3.02
         },
         {
           "planets": [
             "Mars",
             "Jupiter"
           ],
-          "orb": 4.83
+          "orb": 4.95
         },
         {
           "planets": [
             "Mars",
             "Ketu"
           ],
-          "orb": 7.04
+          "orb": 7.2
         },
         {
           "planets": [
             "Jupiter",
             "Ketu"
           ],
-          "orb": 2.22
+          "orb": 2.25
         }
       ],
       "aspects": [
@@ -41630,7 +41637,7 @@
             "Mars"
           ],
           "aspect": "Square",
-          "orb": 6.25
+          "orb": 6.48
         },
         {
           "planets": [
@@ -41638,7 +41645,7 @@
             "Saturn"
           ],
           "aspect": "Trine",
-          "orb": 0.21
+          "orb": 0.16
         },
         {
           "planets": [
@@ -41646,7 +41653,7 @@
             "Mercury"
           ],
           "aspect": "Square",
-          "orb": 1.83
+          "orb": 6.34
         },
         {
           "planets": [
@@ -41654,7 +41661,7 @@
             "Venus"
           ],
           "aspect": "Sextile",
-          "orb": 4.97
+          "orb": 0.13
         },
         {
           "planets": [
@@ -41662,7 +41669,7 @@
             "Rahu"
           ],
           "aspect": "Opposition",
-          "orb": 2.02
+          "orb": 3.02
         },
         {
           "planets": [
@@ -41670,7 +41677,7 @@
             "Venus"
           ],
           "aspect": "Sextile",
-          "orb": 4.1
+          "orb": 4.04
         },
         {
           "planets": [
@@ -41678,7 +41685,7 @@
             "Rahu"
           ],
           "aspect": "Opposition",
-          "orb": 7.04
+          "orb": 7.2
         },
         {
           "planets": [
@@ -41686,7 +41693,7 @@
             "Jupiter"
           ],
           "aspect": "Square",
-          "orb": 6.07
+          "orb": 5.57
         },
         {
           "planets": [
@@ -41694,7 +41701,7 @@
             "Rahu"
           ],
           "aspect": "Square",
-          "orb": 3.86
+          "orb": 3.32
         },
         {
           "planets": [
@@ -41702,7 +41709,7 @@
             "Ketu"
           ],
           "aspect": "Square",
-          "orb": 3.86
+          "orb": 3.32
         },
         {
           "planets": [
@@ -41710,7 +41717,7 @@
             "Venus"
           ],
           "aspect": "Sextile",
-          "orb": 0.73
+          "orb": 0.91
         },
         {
           "planets": [
@@ -41718,7 +41725,7 @@
             "Rahu"
           ],
           "aspect": "Opposition",
-          "orb": 2.22
+          "orb": 2.25
         },
         {
           "planets": [
@@ -41726,7 +41733,7 @@
             "Rahu"
           ],
           "aspect": "Trine",
-          "orb": 2.94
+          "orb": 3.16
         },
         {
           "planets": [
@@ -41734,7 +41741,7 @@
             "Ketu"
           ],
           "aspect": "Sextile",
-          "orb": 2.94
+          "orb": 3.16
         },
         {
           "planets": [
@@ -41747,41 +41754,41 @@
       ],
       "breadth_ratio": 0.0,
       "advancing": 0,
-      "declining": 1349,
+      "declining": 1346,
       "top_sectors": [
         {
-          "name": "Meme",
-          "cosmo_score": 53.8,
-          "astro_bias": "Bullish"
+          "name": "L1",
+          "cosmo_score": 54.5,
+          "astro_bias": "Neutral"
         },
         {
           "name": "Emerging",
-          "cosmo_score": 51.9,
+          "cosmo_score": 54.2,
           "astro_bias": "Neutral"
         },
         {
-          "name": "Payments",
-          "cosmo_score": 50.1,
-          "astro_bias": "Neutral"
+          "name": "Meme",
+          "cosmo_score": 53.6,
+          "astro_bias": "Bullish"
         },
         {
           "name": "AI",
-          "cosmo_score": 49.0,
+          "cosmo_score": 52.9,
           "astro_bias": "Neutral"
         },
         {
           "name": "DeFi",
-          "cosmo_score": 47.7,
+          "cosmo_score": 50.8,
           "astro_bias": "Bearish"
         }
       ],
       "top_stocks": [],
       "key_signals": [
         "Retrograde: Saturn, Rahu, Ketu",
-        "Moon moving Cancer to Virgo within 3 days",
+        "Moon moving Leo to Virgo within 3 days",
         "Waning Gibbous - Distribution phase. Take profits.",
         "Day of Moon - favors Meme, Gaming",
-        "High funding rates: ENJ, SIREN, MON \u2014 longs crowded"
+        "High funding rates: 1MBABYDOGE, KAITO, MON \u2014 longs crowded"
       ],
       "nifty50": null,
       "nifty50_change_pct": null,
