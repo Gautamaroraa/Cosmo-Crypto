@@ -1,11 +1,11 @@
 {
   "meta": {
     "date": "2026-12-04",
-    "generated_at": "2026-12-04T17:00:56Z"
+    "generated_at": "2026-12-04T23:48:44Z"
   },
   "today_conditions": {
     "sun_rashi": "Scorpio",
-    "moon_rashi": "Virgo",
+    "moon_rashi": "Libra",
     "mars_rashi": "Leo",
     "mercury_rashi": "Scorpio",
     "jupiter_rashi": "Leo",
@@ -21,7 +21,7 @@
     "day_ruler": "Venus",
     "market_direction": "Bearish",
     "volatility_bias": "Low",
-    "strongest_sector": "Payments",
+    "strongest_sector": "AI",
     "cosmo_score_bucket": "low",
     "breadth_bucket": "bear"
   },
@@ -64,9 +64,9 @@
     "moon_phase_pattern": {
       "Last Quarter": 3,
       "Waning Gibbous": 2,
-      "First Quarter": 1,
       "Waxing Gibbous": 2,
-      "Full Moon": 1
+      "Full Moon": 1,
+      "First Quarter": 1
     }
   },
   "narratives": [
@@ -81,7 +81,7 @@
       "cosmo_score": 30.6,
       "moon_phase": "Last Quarter",
       "day_ruler": "Venus",
-      "strongest_sector": "Payments",
+      "strongest_sector": "AI",
       "market_direction": "Bearish",
       "outcome_accuracy": null,
       "explanation": {
@@ -98,7 +98,7 @@
     },
     {
       "date": "2026-12-03",
-      "similarity_pct": 89.3,
+      "similarity_pct": 85.7,
       "cosmo_score": 30.6,
       "moon_phase": "Last Quarter",
       "day_ruler": "Jupiter",
@@ -106,7 +106,7 @@
       "market_direction": "Bearish",
       "outcome_accuracy": null,
       "explanation": {
-        "similarity_pct": 89.3,
+        "similarity_pct": 85.7,
         "matched": [
           "Mars in Leo",
           "Jupiter in Leo",
@@ -115,36 +115,14 @@
           "Moon phase Last Quarter"
         ],
         "different": [
-          "Day ruler: Jupiter \u2192 now Venus"
-        ]
-      }
-    },
-    {
-      "date": "2026-12-02",
-      "similarity_pct": 84.8,
-      "cosmo_score": 30.6,
-      "moon_phase": "Last Quarter",
-      "day_ruler": "Mercury",
-      "strongest_sector": "L1",
-      "market_direction": "Bearish",
-      "outcome_accuracy": null,
-      "explanation": {
-        "similarity_pct": 84.8,
-        "matched": [
-          "Mars in Leo",
-          "Jupiter in Leo",
-          "Saturn in Pisces",
-          "Sun in Scorpio",
-          "Moon phase Last Quarter"
-        ],
-        "different": [
-          "Day ruler: Mercury \u2192 now Venus"
+          "Day ruler: Jupiter \u2192 now Venus",
+          "Moon in: Virgo \u2192 now Libra"
         ]
       }
     },
     {
       "date": "2026-12-01",
-      "similarity_pct": 83.9,
+      "similarity_pct": 81.2,
       "cosmo_score": 30.6,
       "moon_phase": "Last Quarter",
       "day_ruler": "Mars",
@@ -152,7 +130,7 @@
       "market_direction": "Bearish",
       "outcome_accuracy": null,
       "explanation": {
-        "similarity_pct": 83.9,
+        "similarity_pct": 81.2,
         "matched": [
           "Mars in Leo",
           "Jupiter in Leo",
@@ -162,7 +140,31 @@
         ],
         "different": [
           "Day ruler: Mars \u2192 now Venus",
-          "Moon in: Leo \u2192 now Virgo"
+          "Moon in: Leo \u2192 now Libra"
+        ]
+      }
+    },
+    {
+      "date": "2026-12-02",
+      "similarity_pct": 81.2,
+      "cosmo_score": 30.6,
+      "moon_phase": "Last Quarter",
+      "day_ruler": "Mercury",
+      "strongest_sector": "L1",
+      "market_direction": "Bearish",
+      "outcome_accuracy": null,
+      "explanation": {
+        "similarity_pct": 81.2,
+        "matched": [
+          "Mars in Leo",
+          "Jupiter in Leo",
+          "Saturn in Pisces",
+          "Sun in Scorpio",
+          "Moon phase Last Quarter"
+        ],
+        "different": [
+          "Day ruler: Mercury \u2192 now Venus",
+          "Moon in: Virgo \u2192 now Libra"
         ]
       }
     },
@@ -186,7 +188,7 @@
         ],
         "different": [
           "Moon phase: Waning Gibbous \u2192 now Last Quarter",
-          "Moon in: Gemini \u2192 now Virgo"
+          "Moon in: Gemini \u2192 now Libra"
         ]
       }
     }
