@@ -1,23 +1,23 @@
 {
   "meta": {
     "date": "2026-12-06",
-    "generated_at": "2026-12-06T03:27:04Z"
+    "generated_at": "2026-12-06T12:24:34Z"
   },
   "signals": [
-    "High funding rates: ESPORTS, ARIA, AIOT \u2014 longs overcrowded, reversal risk",
-    "Negative funding: VANA, WLFI, IRYS \u2014 shorts paying, potential squeeze",
-    "Rising OI (6h): BTC, ARIA, EVAA \u2014 fresh positions building",
-    "Top gainers today: STRK +83.52%, AVAAI +42.53%, ZK +28.83%",
+    "High funding rates: NVDAB, ESPORTS, XMR \u2014 longs overcrowded, reversal risk",
+    "Negative funding: WLFI, MEME, VANA \u2014 shorts paying, potential squeeze",
+    "Rising OI (6h): BTC, ETH, XAUT \u2014 fresh positions building",
+    "Top gainers today: AVAAI +79.11%, STRK +72.76%, ZK +23.69%",
     "Highest volume: BTC, ETH, SOL"
   ],
   "coins": {
     "SOLUSD": {
       "name": "SOL",
       "symbol": "SOLUSD",
-      "price": 59.339,
-      "oi_usd": 8755224.0,
+      "price": 60.371,
+      "oi_usd": 9177584.0,
       "oi_trend": "Rising",
-      "oi_change_6h": 28992.0,
+      "oi_change_6h": 180195.0,
       "funding": {
         "rate": 1.0,
         "annualized": 1095.0,
@@ -28,66 +28,10 @@
     "BNBUSD": {
       "name": "BNB",
       "symbol": "BNBUSD",
-      "price": 442.31,
-      "oi_usd": 350386.0,
+      "price": 447.08,
+      "oi_usd": 383532.0,
       "oi_trend": "Rising",
-      "oi_change_6h": 1682.0,
-      "funding": {
-        "rate": -0.2313,
-        "annualized": -253.2,
-        "sentiment": "Short Heavy"
-      },
-      "ls_ratio": null
-    },
-    "XRPUSD": {
-      "name": "XRP",
-      "symbol": "XRPUSD",
-      "price": 0.7494,
-      "oi_usd": 1148286.0,
-      "oi_trend": "Rising",
-      "oi_change_6h": 47103.0,
-      "funding": {
-        "rate": 0.776,
-        "annualized": 849.7,
-        "sentiment": "Long Heavy"
-      },
-      "ls_ratio": null
-    },
-    "ADAUSD": {
-      "name": "ADA",
-      "symbol": "ADAUSD",
-      "price": 0.123,
-      "oi_usd": 160755.0,
-      "oi_trend": "Falling",
-      "oi_change_6h": -7542.0,
-      "funding": {
-        "rate": -5.3399,
-        "annualized": -5847.2,
-        "sentiment": "Short Heavy"
-      },
-      "ls_ratio": null
-    },
-    "AVAXUSD": {
-      "name": "AVAX",
-      "symbol": "AVAXUSD",
-      "price": 5.508,
-      "oi_usd": 179105.0,
-      "oi_trend": "Rising",
-      "oi_change_6h": 3758.0,
-      "funding": {
-        "rate": 0.2501,
-        "annualized": 273.9,
-        "sentiment": "Long Heavy"
-      },
-      "ls_ratio": null
-    },
-    "DOTUSD": {
-      "name": "DOT",
-      "symbol": "DOTUSD",
-      "price": 0.513,
-      "oi_usd": 57989.0,
-      "oi_trend": "Falling",
-      "oi_change_6h": -3018.0,
+      "oi_change_6h": 27180.0,
       "funding": {
         "rate": 1.0,
         "annualized": 1095.0,
@@ -95,27 +39,83 @@
       },
       "ls_ratio": null
     },
+    "XRPUSD": {
+      "name": "XRP",
+      "symbol": "XRPUSD",
+      "price": 0.7548,
+      "oi_usd": 1258489.0,
+      "oi_trend": "Rising",
+      "oi_change_6h": 59278.0,
+      "funding": {
+        "rate": 1.0,
+        "annualized": 1095.0,
+        "sentiment": "Long Heavy"
+      },
+      "ls_ratio": null
+    },
+    "ADAUSD": {
+      "name": "ADA",
+      "symbol": "ADAUSD",
+      "price": 0.1254,
+      "oi_usd": 201863.0,
+      "oi_trend": "Falling",
+      "oi_change_6h": -13692.0,
+      "funding": {
+        "rate": 1.0,
+        "annualized": 1095.0,
+        "sentiment": "Long Heavy"
+      },
+      "ls_ratio": null
+    },
+    "AVAXUSD": {
+      "name": "AVAX",
+      "symbol": "AVAXUSD",
+      "price": 5.56,
+      "oi_usd": 190156.0,
+      "oi_trend": "Rising",
+      "oi_change_6h": 15467.0,
+      "funding": {
+        "rate": 0.7143,
+        "annualized": 782.1,
+        "sentiment": "Long Heavy"
+      },
+      "ls_ratio": null
+    },
+    "DOTUSD": {
+      "name": "DOT",
+      "symbol": "DOTUSD",
+      "price": 0.524,
+      "oi_usd": 57461.0,
+      "oi_trend": "Falling",
+      "oi_change_6h": -2154.0,
+      "funding": {
+        "rate": 0.7439,
+        "annualized": 814.5,
+        "sentiment": "Long Heavy"
+      },
+      "ls_ratio": null
+    },
     "LINKUSD": {
       "name": "LINK",
       "symbol": "LINKUSD",
-      "price": 7.464,
-      "oi_usd": 143544.0,
-      "oi_trend": "Rising",
-      "oi_change_6h": 3982.0,
+      "price": 7.472,
+      "oi_usd": 133683.0,
+      "oi_trend": "Falling",
+      "oi_change_6h": -4906.0,
       "funding": {
-        "rate": -2.9711,
-        "annualized": -3253.4,
-        "sentiment": "Short Heavy"
+        "rate": 1.0,
+        "annualized": 1095.0,
+        "sentiment": "Long Heavy"
       },
       "ls_ratio": null
     },
     "ARBUSD": {
       "name": "ARB",
       "symbol": "ARBUSD",
-      "price": 0.102,
-      "oi_usd": 33985.0,
+      "price": 0.1135,
+      "oi_usd": 42177.0,
       "oi_trend": "Rising",
-      "oi_change_6h": 25.0,
+      "oi_change_6h": 4432.0,
       "funding": {
         "rate": 1.0,
         "annualized": 1095.0,
@@ -126,13 +126,13 @@
     "OPUSD": {
       "name": "OP",
       "symbol": "OPUSD",
-      "price": 0.0622,
-      "oi_usd": 11052.0,
-      "oi_trend": "Rising",
-      "oi_change_6h": 4162.0,
+      "price": 0.0659,
+      "oi_usd": 13345.0,
+      "oi_trend": "Falling",
+      "oi_change_6h": -550.0,
       "funding": {
-        "rate": 1.0,
-        "annualized": 1095.0,
+        "rate": 1.1532,
+        "annualized": 1262.7,
         "sentiment": "Long Heavy"
       },
       "ls_ratio": null
@@ -140,13 +140,13 @@
     "INJUSD": {
       "name": "INJ",
       "symbol": "INJUSD",
-      "price": 4.884,
-      "oi_usd": 12469.0,
+      "price": 5.261,
+      "oi_usd": 18560.0,
       "oi_trend": "Rising",
-      "oi_change_6h": 528.0,
+      "oi_change_6h": 1798.0,
       "funding": {
-        "rate": -3.5473,
-        "annualized": -3884.3,
+        "rate": -6.4855,
+        "annualized": -7101.7,
         "sentiment": "Short Heavy"
       },
       "ls_ratio": null
@@ -154,10 +154,10 @@
     "APTUSD": {
       "name": "APT",
       "symbol": "APTUSD",
-      "price": 0.3341,
-      "oi_usd": 15606.0,
-      "oi_trend": "Rising",
-      "oi_change_6h": 1506.0,
+      "price": 0.3651,
+      "oi_usd": 15859.0,
+      "oi_trend": "Falling",
+      "oi_change_6h": -1170.0,
       "funding": {
         "rate": 1.0,
         "annualized": 1095.0,
@@ -168,10 +168,10 @@
     "SUIUSD": {
       "name": "SUI",
       "symbol": "SUIUSD",
-      "price": 0.5712,
-      "oi_usd": 193748.0,
-      "oi_trend": "Rising",
-      "oi_change_6h": 6290.0,
+      "price": 0.5854,
+      "oi_usd": 204989.0,
+      "oi_trend": "Falling",
+      "oi_change_6h": -2973.0,
       "funding": {
         "rate": 1.0,
         "annualized": 1095.0,
@@ -182,10 +182,10 @@
     "DOGEUSD": {
       "name": "DOGE",
       "symbol": "DOGEUSD",
-      "price": 0.0457,
-      "oi_usd": 403872.0,
+      "price": 0.0472,
+      "oi_usd": 426279.0,
       "oi_trend": "Falling",
-      "oi_change_6h": -9233.0,
+      "oi_change_6h": -7453.0,
       "funding": {
         "rate": 1.0,
         "annualized": 1095.0,
@@ -196,42 +196,42 @@
     "UNIUSD": {
       "name": "UNI",
       "symbol": "UNIUSD",
-      "price": 3.852,
-      "oi_usd": 95780.0,
+      "price": 3.946,
+      "oi_usd": 116068.0,
       "oi_trend": "Rising",
-      "oi_change_6h": 9816.0,
+      "oi_change_6h": 20047.0,
       "funding": {
-        "rate": -3.8302,
-        "annualized": -4194.1,
-        "sentiment": "Short Heavy"
+        "rate": 1.0,
+        "annualized": 1095.0,
+        "sentiment": "Long Heavy"
       },
       "ls_ratio": null
     },
     "BTCUSD": {
       "name": "BTC",
       "symbol": "BTCUSD",
-      "price": 44452.5,
-      "oi_usd": 31453997.0,
+      "price": 45365.0,
+      "oi_usd": 39644529.0,
       "oi_trend": "Rising",
-      "oi_change_6h": 1565772.0,
+      "oi_change_6h": 4746278.0,
       "funding": {
-        "rate": 0.6212,
-        "annualized": 680.2,
-        "sentiment": "Long Heavy"
+        "rate": -0.062,
+        "annualized": -67.8,
+        "sentiment": "Short Heavy"
       },
       "ls_ratio": null
     },
     "ETHUSD": {
       "name": "ETH",
       "symbol": "ETHUSD",
-      "price": 1400.8,
-      "oi_usd": 19538646.0,
-      "oi_trend": "Falling",
-      "oi_change_6h": -718510.0,
+      "price": 1412.35,
+      "oi_usd": 23121748.0,
+      "oi_trend": "Rising",
+      "oi_change_6h": 2825026.0,
       "funding": {
-        "rate": -0.1171,
-        "annualized": -128.2,
-        "sentiment": "Short Heavy"
+        "rate": 0.2004,
+        "annualized": 219.5,
+        "sentiment": "Long Heavy"
       },
       "ls_ratio": null
     }
@@ -239,414 +239,414 @@
   "oi_analysis": {
     "top_oi": [
       {
-        "symbol": "XAUTUSD",
-        "name": "XAUT",
-        "oi_usd": 34805789.0,
-        "oi_change_6h": -219997.0,
-        "price": 3756.31,
-        "change_pct": -0.17
-      },
-      {
         "symbol": "BTCUSD",
         "name": "BTC",
-        "oi_usd": 31453997.0,
-        "oi_change_6h": 1565772.0,
-        "price": 44452.5,
-        "change_pct": 0.72
+        "oi_usd": 39644529.0,
+        "oi_change_6h": 4746278.0,
+        "price": 45365.0,
+        "change_pct": 6.25
+      },
+      {
+        "symbol": "XAUTUSD",
+        "name": "XAUT",
+        "oi_usd": 35504269.0,
+        "oi_change_6h": 663653.0,
+        "price": 3759.41,
+        "change_pct": 0.14
       },
       {
         "symbol": "ETHUSD",
         "name": "ETH",
-        "oi_usd": 19538646.0,
-        "oi_change_6h": -718510.0,
-        "price": 1400.8,
-        "change_pct": 1.02
+        "oi_usd": 23121748.0,
+        "oi_change_6h": 2825026.0,
+        "price": 1412.35,
+        "change_pct": 4.23
       },
       {
         "symbol": "PAXGUSD",
         "name": "PAXG",
-        "oi_usd": 10131443.0,
-        "oi_change_6h": -124428.0,
-        "price": 3753.9,
-        "change_pct": -0.22
+        "oi_usd": 9992983.0,
+        "oi_change_6h": -147021.0,
+        "price": 3755.6,
+        "change_pct": 0.11
       },
       {
         "symbol": "SOLUSD",
         "name": "SOL",
-        "oi_usd": 8755224.0,
-        "oi_change_6h": 28992.0,
-        "price": 59.339,
-        "change_pct": 4.84
+        "oi_usd": 9177584.0,
+        "oi_change_6h": 180195.0,
+        "price": 60.371,
+        "change_pct": 8.2
       },
       {
         "symbol": "SLVONUSD",
         "name": "SLVON",
-        "oi_usd": 2805624.0,
-        "oi_change_6h": -1650.0,
-        "price": 41.77,
-        "change_pct": -0.36
+        "oi_usd": 2822298.0,
+        "oi_change_6h": 37091.0,
+        "price": 41.91,
+        "change_pct": 0.53
       },
       {
         "symbol": "XRPUSD",
         "name": "XRP",
-        "oi_usd": 1148286.0,
-        "oi_change_6h": 47103.0,
-        "price": 0.7494,
-        "change_pct": 3.39
+        "oi_usd": 1258489.0,
+        "oi_change_6h": 59278.0,
+        "price": 0.7548,
+        "change_pct": 3.94
       },
       {
         "symbol": "NVDABUSD",
         "name": "NVDAB",
-        "oi_usd": 1040608.0,
-        "oi_change_6h": 17234.0,
-        "price": 134.75,
-        "change_pct": 0.04
+        "oi_usd": 1065196.0,
+        "oi_change_6h": 14483.0,
+        "price": 135.3,
+        "change_pct": 1.5
       },
       {
         "symbol": "ZECUSD",
         "name": "ZEC",
-        "oi_usd": 949562.0,
-        "oi_change_6h": 40770.0,
-        "price": 823.25,
-        "change_pct": -2.43
+        "oi_usd": 1042905.0,
+        "oi_change_6h": 78914.0,
+        "price": 817.03,
+        "change_pct": 3.9
       },
       {
         "symbol": "SPYBUSD",
         "name": "SPYB",
-        "oi_usd": 631232.0,
-        "oi_change_6h": 8962.0,
-        "price": 725.07,
-        "change_pct": -0.1
+        "oi_usd": 654296.0,
+        "oi_change_6h": 22408.0,
+        "price": 725.42,
+        "change_pct": 0.19
       }
     ],
     "rising_oi": [
       {
         "symbol": "BTCUSD",
         "name": "BTC",
-        "oi_usd": 31453997.0,
-        "oi_change_6h": 1565772.0,
-        "price": 44452.5,
-        "change_pct": 0.72
+        "oi_usd": 39644529.0,
+        "oi_change_6h": 4746278.0,
+        "price": 45365.0,
+        "change_pct": 6.25
       },
-      {
-        "symbol": "ARIAUSD",
-        "name": "ARIA",
-        "oi_usd": 545401.0,
-        "oi_change_6h": 98390.0,
-        "price": 0.2185,
-        "change_pct": 12.91
-      },
-      {
-        "symbol": "EVAAUSD",
-        "name": "EVAA",
-        "oi_usd": 394393.0,
-        "oi_change_6h": 88603.0,
-        "price": 0.4078,
-        "change_pct": -53.53
-      },
-      {
-        "symbol": "BLESSUSD",
-        "name": "BLESS",
-        "oi_usd": 149049.0,
-        "oi_change_6h": 55805.0,
-        "price": 0.0136,
-        "change_pct": 24.47
-      },
-      {
-        "symbol": "XRPUSD",
-        "name": "XRP",
-        "oi_usd": 1148286.0,
-        "oi_change_6h": 47103.0,
-        "price": 0.7494,
-        "change_pct": 3.39
-      }
-    ],
-    "falling_oi": [
       {
         "symbol": "ETHUSD",
         "name": "ETH",
-        "oi_usd": 19538646.0,
-        "oi_change_6h": -718510.0,
-        "price": 1400.8,
-        "change_pct": 1.02
+        "oi_usd": 23121748.0,
+        "oi_change_6h": 2825026.0,
+        "price": 1412.35,
+        "change_pct": 4.23
       },
       {
         "symbol": "XAUTUSD",
         "name": "XAUT",
-        "oi_usd": 34805789.0,
-        "oi_change_6h": -219997.0,
-        "price": 3756.31,
-        "change_pct": -0.17
+        "oi_usd": 35504269.0,
+        "oi_change_6h": 663653.0,
+        "price": 3759.41,
+        "change_pct": 0.14
       },
+      {
+        "symbol": "SOLUSD",
+        "name": "SOL",
+        "oi_usd": 9177584.0,
+        "oi_change_6h": 180195.0,
+        "price": 60.371,
+        "change_pct": 8.2
+      },
+      {
+        "symbol": "EVAAUSD",
+        "name": "EVAA",
+        "oi_usd": 651212.0,
+        "oi_change_6h": 111136.0,
+        "price": 0.481,
+        "change_pct": -20.91
+      }
+    ],
+    "falling_oi": [
       {
         "symbol": "PAXGUSD",
         "name": "PAXG",
-        "oi_usd": 10131443.0,
-        "oi_change_6h": -124428.0,
-        "price": 3753.9,
-        "change_pct": -0.22
+        "oi_usd": 9992983.0,
+        "oi_change_6h": -147021.0,
+        "price": 3755.6,
+        "change_pct": 0.11
       },
       {
-        "symbol": "BTWUSD",
-        "name": "BTW",
-        "oi_usd": 134357.0,
-        "oi_change_6h": -34635.0,
-        "price": 2.558,
-        "change_pct": -14.35
+        "symbol": "BCHUSD",
+        "name": "BCH",
+        "oi_usd": 103770.0,
+        "oi_change_6h": -61220.0,
+        "price": 172.57,
+        "change_pct": 8.48
       },
       {
-        "symbol": "AINUSD",
-        "name": "AIN",
-        "oi_usd": 98498.0,
-        "oi_change_6h": -14277.0,
-        "price": 0.0679,
-        "change_pct": -4.34
+        "symbol": "STRKUSD",
+        "name": "STRK",
+        "oi_usd": 218759.0,
+        "oi_change_6h": -25538.0,
+        "price": 0.0686,
+        "change_pct": 72.76
+      },
+      {
+        "symbol": "TSLABUSD",
+        "name": "TSLAB",
+        "oi_usd": 57305.0,
+        "oi_change_6h": -16818.0,
+        "price": 410.4,
+        "change_pct": 0.59
+      },
+      {
+        "symbol": "VVVUSD",
+        "name": "VVV",
+        "oi_usd": 49514.0,
+        "oi_change_6h": -14641.0,
+        "price": 23.869,
+        "change_pct": 4.41
       }
     ]
   },
   "funding": {
     "all": [
       {
-        "symbol": "VANAUSD",
-        "name": "VANA",
-        "rate": -76.2938,
-        "annualized": -83541.7,
-        "sentiment": "Short Heavy",
-        "signal": "BULLISH"
+        "symbol": "NVDABUSD",
+        "name": "NVDAB",
+        "rate": 19.8393,
+        "annualized": 21724.0,
+        "sentiment": "Strongly Long",
+        "signal": "BEARISH"
       },
       {
         "symbol": "WLFIUSD",
         "name": "WLFI",
-        "rate": -24.2911,
-        "annualized": -26598.8,
+        "rate": -19.8301,
+        "annualized": -21714.0,
         "sentiment": "Short Heavy",
         "signal": "BULLISH"
       },
       {
-        "symbol": "IRYSUSD",
-        "name": "IRYS",
-        "rate": -19.9676,
-        "annualized": -21864.5,
+        "symbol": "MEMEUSD",
+        "name": "MEME",
+        "rate": -19.302,
+        "annualized": -21135.6,
         "sentiment": "Short Heavy",
         "signal": "BULLISH"
       },
       {
-        "symbol": "ZKUSD",
-        "name": "ZK",
-        "rate": -17.2517,
-        "annualized": -18890.6,
+        "symbol": "VANAUSD",
+        "name": "VANA",
+        "rate": -17.3139,
+        "annualized": -18958.7,
         "sentiment": "Short Heavy",
         "signal": "BULLISH"
       },
       {
         "symbol": "ESPORTSUSD",
         "name": "ESPORTS",
-        "rate": 16.3847,
-        "annualized": 17941.2,
-        "sentiment": "Strongly Long",
-        "signal": "BEARISH"
-      },
-      {
-        "symbol": "ALTUSD",
-        "name": "ALT",
-        "rate": -14.6479,
-        "annualized": -16039.5,
-        "sentiment": "Short Heavy",
-        "signal": "BULLISH"
-      },
-      {
-        "symbol": "ARIAUSD",
-        "name": "ARIA",
-        "rate": 12.8865,
-        "annualized": 14110.7,
-        "sentiment": "Strongly Long",
-        "signal": "BEARISH"
-      },
-      {
-        "symbol": "SAHARAUSD",
-        "name": "SAHARA",
-        "rate": -12.7495,
-        "annualized": -13960.7,
-        "sentiment": "Short Heavy",
-        "signal": "BULLISH"
-      },
-      {
-        "symbol": "MEUSD",
-        "name": "ME",
-        "rate": -11.1469,
-        "annualized": -12205.9,
-        "sentiment": "Short Heavy",
-        "signal": "BULLISH"
-      },
-      {
-        "symbol": "AIOTUSD",
-        "name": "AIOT",
-        "rate": 10.4928,
-        "annualized": 11489.6,
-        "sentiment": "Strongly Long",
-        "signal": "BEARISH"
-      },
-      {
-        "symbol": "ORDERUSD",
-        "name": "ORDER",
-        "rate": 9.8009,
-        "annualized": 10732.0,
-        "sentiment": "Strongly Long",
-        "signal": "BEARISH"
-      },
-      {
-        "symbol": "AKEUSD",
-        "name": "AKE",
-        "rate": 9.65,
-        "annualized": 10566.7,
-        "sentiment": "Strongly Long",
-        "signal": "BEARISH"
-      },
-      {
-        "symbol": "LDOUSD",
-        "name": "LDO",
-        "rate": -9.5935,
-        "annualized": -10504.9,
-        "sentiment": "Short Heavy",
-        "signal": "BULLISH"
-      },
-      {
-        "symbol": "CAPUSD",
-        "name": "CAP",
-        "rate": 9.4034,
-        "annualized": 10296.7,
+        "rate": 16.0446,
+        "annualized": 17568.9,
         "sentiment": "Strongly Long",
         "signal": "BEARISH"
       },
       {
         "symbol": "XMRUSD",
         "name": "XMR",
-        "rate": 9.3487,
-        "annualized": 10236.8,
+        "rate": 14.4767,
+        "annualized": 15852.0,
         "sentiment": "Strongly Long",
         "signal": "BEARISH"
       },
       {
-        "symbol": "SPXUSD",
-        "name": "SPX",
-        "rate": -9.2667,
-        "annualized": -10147.1,
+        "symbol": "BTWUSD",
+        "name": "BTW",
+        "rate": -9.998,
+        "annualized": -10947.8,
         "sentiment": "Short Heavy",
         "signal": "BULLISH"
       },
       {
-        "symbol": "RAREUSD",
-        "name": "RARE",
-        "rate": -8.618,
-        "annualized": -9436.7,
+        "symbol": "IOTAUSD",
+        "name": "IOTA",
+        "rate": -9.985,
+        "annualized": -10933.6,
         "sentiment": "Short Heavy",
         "signal": "BULLISH"
       },
       {
-        "symbol": "DEEPUSD",
-        "name": "DEEP",
-        "rate": -8.1889,
-        "annualized": -8966.9,
-        "sentiment": "Short Heavy",
-        "signal": "BULLISH"
+        "symbol": "LIGHTUSD",
+        "name": "LIGHT",
+        "rate": 9.2628,
+        "annualized": 10142.8,
+        "sentiment": "Strongly Long",
+        "signal": "BEARISH"
       },
       {
-        "symbol": "1000SATSUSD",
-        "name": "1000SATS",
-        "rate": 8.0774,
-        "annualized": 8844.7,
+        "symbol": "SIRENUSD",
+        "name": "SIREN",
+        "rate": 9.0847,
+        "annualized": 9947.8,
         "sentiment": "Strongly Long",
         "signal": "BEARISH"
       },
       {
         "symbol": "EVAAUSD",
         "name": "EVAA",
-        "rate": 7.7451,
-        "annualized": 8480.9,
-        "sentiment": "Strongly Long",
-        "signal": "BEARISH"
-      }
-    ],
-    "high_funding": [
-      {
-        "symbol": "ESPORTSUSD",
-        "name": "ESPORTS",
-        "rate": 16.3847,
-        "annualized": 17941.2,
+        "rate": 8.7414,
+        "annualized": 9571.8,
         "sentiment": "Strongly Long",
         "signal": "BEARISH"
       },
       {
-        "symbol": "ARIAUSD",
-        "name": "ARIA",
-        "rate": 12.8865,
-        "annualized": 14110.7,
+        "symbol": "XANUSD",
+        "name": "XAN",
+        "rate": 8.2129,
+        "annualized": 8993.2,
         "sentiment": "Strongly Long",
         "signal": "BEARISH"
       },
       {
         "symbol": "AIOTUSD",
         "name": "AIOT",
-        "rate": 10.4928,
-        "annualized": 11489.6,
+        "rate": -8.199,
+        "annualized": -8978.0,
+        "sentiment": "Short Heavy",
+        "signal": "BULLISH"
+      },
+      {
+        "symbol": "ARIAUSD",
+        "name": "ARIA",
+        "rate": 8.0451,
+        "annualized": 8809.4,
         "sentiment": "Strongly Long",
         "signal": "BEARISH"
       },
       {
-        "symbol": "ORDERUSD",
-        "name": "ORDER",
-        "rate": 9.8009,
-        "annualized": 10732.0,
+        "symbol": "MELANIAUSD",
+        "name": "MELANIA",
+        "rate": 7.539,
+        "annualized": 8255.2,
         "sentiment": "Strongly Long",
         "signal": "BEARISH"
       },
       {
-        "symbol": "AKEUSD",
-        "name": "AKE",
-        "rate": 9.65,
-        "annualized": 10566.7,
+        "symbol": "RAREUSD",
+        "name": "RARE",
+        "rate": -7.316,
+        "annualized": -8011.0,
+        "sentiment": "Short Heavy",
+        "signal": "BULLISH"
+      },
+      {
+        "symbol": "CAPUSD",
+        "name": "CAP",
+        "rate": 7.2184,
+        "annualized": 7904.2,
+        "sentiment": "Strongly Long",
+        "signal": "BEARISH"
+      },
+      {
+        "symbol": "NEIROUSD",
+        "name": "NEIRO",
+        "rate": -6.9842,
+        "annualized": -7647.7,
+        "sentiment": "Short Heavy",
+        "signal": "BULLISH"
+      },
+      {
+        "symbol": "STXUSD",
+        "name": "STX",
+        "rate": -6.604,
+        "annualized": -7231.4,
+        "sentiment": "Short Heavy",
+        "signal": "BULLISH"
+      },
+      {
+        "symbol": "INJUSD",
+        "name": "INJ",
+        "rate": -6.4855,
+        "annualized": -7101.7,
+        "sentiment": "Short Heavy",
+        "signal": "BULLISH"
+      }
+    ],
+    "high_funding": [
+      {
+        "symbol": "NVDABUSD",
+        "name": "NVDAB",
+        "rate": 19.8393,
+        "annualized": 21724.0,
+        "sentiment": "Strongly Long",
+        "signal": "BEARISH"
+      },
+      {
+        "symbol": "ESPORTSUSD",
+        "name": "ESPORTS",
+        "rate": 16.0446,
+        "annualized": 17568.9,
+        "sentiment": "Strongly Long",
+        "signal": "BEARISH"
+      },
+      {
+        "symbol": "XMRUSD",
+        "name": "XMR",
+        "rate": 14.4767,
+        "annualized": 15852.0,
+        "sentiment": "Strongly Long",
+        "signal": "BEARISH"
+      },
+      {
+        "symbol": "LIGHTUSD",
+        "name": "LIGHT",
+        "rate": 9.2628,
+        "annualized": 10142.8,
+        "sentiment": "Strongly Long",
+        "signal": "BEARISH"
+      },
+      {
+        "symbol": "SIRENUSD",
+        "name": "SIREN",
+        "rate": 9.0847,
+        "annualized": 9947.8,
         "sentiment": "Strongly Long",
         "signal": "BEARISH"
       }
     ],
     "neg_funding": [
       {
-        "symbol": "VANAUSD",
-        "name": "VANA",
-        "rate": -76.2938,
-        "annualized": -83541.7,
-        "sentiment": "Short Heavy",
-        "signal": "BULLISH"
-      },
-      {
         "symbol": "WLFIUSD",
         "name": "WLFI",
-        "rate": -24.2911,
-        "annualized": -26598.8,
+        "rate": -19.8301,
+        "annualized": -21714.0,
         "sentiment": "Short Heavy",
         "signal": "BULLISH"
       },
       {
-        "symbol": "IRYSUSD",
-        "name": "IRYS",
-        "rate": -19.9676,
-        "annualized": -21864.5,
+        "symbol": "MEMEUSD",
+        "name": "MEME",
+        "rate": -19.302,
+        "annualized": -21135.6,
         "sentiment": "Short Heavy",
         "signal": "BULLISH"
       },
       {
-        "symbol": "ZKUSD",
-        "name": "ZK",
-        "rate": -17.2517,
-        "annualized": -18890.6,
+        "symbol": "VANAUSD",
+        "name": "VANA",
+        "rate": -17.3139,
+        "annualized": -18958.7,
         "sentiment": "Short Heavy",
         "signal": "BULLISH"
       },
       {
-        "symbol": "ALTUSD",
-        "name": "ALT",
-        "rate": -14.6479,
-        "annualized": -16039.5,
+        "symbol": "BTWUSD",
+        "name": "BTW",
+        "rate": -9.998,
+        "annualized": -10947.8,
+        "sentiment": "Short Heavy",
+        "signal": "BULLISH"
+      },
+      {
+        "symbol": "IOTAUSD",
+        "name": "IOTA",
+        "rate": -9.985,
+        "annualized": -10933.6,
         "sentiment": "Short Heavy",
         "signal": "BULLISH"
       }
@@ -655,98 +655,98 @@
   "structure": {
     "top_gainers": [
       {
-        "symbol": "STRKUSD",
-        "name": "STRK",
-        "change_pct": 83.52,
-        "volume_usd": 23980593.50399992
-      },
-      {
         "symbol": "AVAAIUSD",
         "name": "AVAAI",
-        "change_pct": 42.53,
-        "volume_usd": 265210.5063999998
+        "change_pct": 79.11,
+        "volume_usd": 6951414.982900012
+      },
+      {
+        "symbol": "STRKUSD",
+        "name": "STRK",
+        "change_pct": 72.76,
+        "volume_usd": 42286115.600000024
       },
       {
         "symbol": "ZKUSD",
         "name": "ZK",
-        "change_pct": 28.83,
-        "volume_usd": 598778.8854000012
+        "change_pct": 23.69,
+        "volume_usd": 1415670.6947000022
       },
       {
-        "symbol": "ACTUSD",
-        "name": "ACT",
-        "change_pct": 28.16,
-        "volume_usd": 4958857.398589989
+        "symbol": "ESPORTSUSD",
+        "name": "ESPORTS",
+        "change_pct": 23.66,
+        "volume_usd": 352934.34699999983
       },
       {
-        "symbol": "BLESSUSD",
-        "name": "BLESS",
-        "change_pct": 24.47,
-        "volume_usd": 5186012.398
+        "symbol": "1000PEPEUSD",
+        "name": "1000PEPE",
+        "change_pct": 18.6,
+        "volume_usd": 459104.22999999986
       }
     ],
     "top_losers": [
       {
         "symbol": "EVAAUSD",
         "name": "EVAA",
-        "change_pct": -53.53,
-        "volume_usd": 63578804.919400394
+        "change_pct": -20.91,
+        "volume_usd": 61048007.849800006
       },
       {
-        "symbol": "JCTUSD",
-        "name": "JCT",
-        "change_pct": -19.17,
-        "volume_usd": 805809.9719999996
-      },
-      {
-        "symbol": "XPLUSD",
-        "name": "XPL",
-        "change_pct": -14.75,
-        "volume_usd": 290409.04649999994
+        "symbol": "MEMEUSD",
+        "name": "MEME",
+        "change_pct": -14.79,
+        "volume_usd": 2153316.1774399946
       },
       {
         "symbol": "BTWUSD",
         "name": "BTW",
-        "change_pct": -14.35,
-        "volume_usd": 8796376.590000018
+        "change_pct": -13.48,
+        "volume_usd": 5454574.755000021
       },
       {
-        "symbol": "ALLOUSD",
-        "name": "ALLO",
-        "change_pct": -12.41,
-        "volume_usd": 27601.4
+        "symbol": "FFUSD",
+        "name": "FF",
+        "change_pct": -10.73,
+        "volume_usd": 42906.159
+      },
+      {
+        "symbol": "XPLUSD",
+        "name": "XPL",
+        "change_pct": -9.79,
+        "volume_usd": 398813.57739999983
       }
     ],
     "top_volume": [
       {
         "symbol": "BTCUSD",
         "name": "BTC",
-        "change_pct": 0.72,
-        "volume_usd": 2792902325.346108
+        "change_pct": 6.25,
+        "volume_usd": 2486651210.50301
       },
       {
         "symbol": "ETHUSD",
         "name": "ETH",
-        "change_pct": 1.02,
-        "volume_usd": 1111447573.8825064
+        "change_pct": 4.23,
+        "volume_usd": 1056802493.1705016
       },
       {
         "symbol": "SOLUSD",
         "name": "SOL",
-        "change_pct": 4.84,
-        "volume_usd": 178912938.3066
-      },
-      {
-        "symbol": "XAUTUSD",
-        "name": "XAUT",
-        "change_pct": -0.17,
-        "volume_usd": 100172410.23329058
+        "change_pct": 8.2,
+        "volume_usd": 162879028.83700198
       },
       {
         "symbol": "EVAAUSD",
         "name": "EVAA",
-        "change_pct": -53.53,
-        "volume_usd": 63578804.919400394
+        "change_pct": -20.91,
+        "volume_usd": 61048007.849800006
+      },
+      {
+        "symbol": "XAUTUSD",
+        "name": "XAUT",
+        "change_pct": 0.14,
+        "volume_usd": 55818768.73194045
       }
     ]
   },
@@ -755,98 +755,98 @@
   "overview": {
     "top_gainers": [
       {
-        "symbol": "STRKUSD",
-        "name": "STRK",
-        "change_pct": 83.52,
-        "volume_usd": 23980593.50399992
-      },
-      {
         "symbol": "AVAAIUSD",
         "name": "AVAAI",
-        "change_pct": 42.53,
-        "volume_usd": 265210.5063999998
+        "change_pct": 79.11,
+        "volume_usd": 6951414.982900012
+      },
+      {
+        "symbol": "STRKUSD",
+        "name": "STRK",
+        "change_pct": 72.76,
+        "volume_usd": 42286115.600000024
       },
       {
         "symbol": "ZKUSD",
         "name": "ZK",
-        "change_pct": 28.83,
-        "volume_usd": 598778.8854000012
+        "change_pct": 23.69,
+        "volume_usd": 1415670.6947000022
       },
       {
-        "symbol": "ACTUSD",
-        "name": "ACT",
-        "change_pct": 28.16,
-        "volume_usd": 4958857.398589989
+        "symbol": "ESPORTSUSD",
+        "name": "ESPORTS",
+        "change_pct": 23.66,
+        "volume_usd": 352934.34699999983
       },
       {
-        "symbol": "BLESSUSD",
-        "name": "BLESS",
-        "change_pct": 24.47,
-        "volume_usd": 5186012.398
+        "symbol": "1000PEPEUSD",
+        "name": "1000PEPE",
+        "change_pct": 18.6,
+        "volume_usd": 459104.22999999986
       }
     ],
     "top_losers": [
       {
         "symbol": "EVAAUSD",
         "name": "EVAA",
-        "change_pct": -53.53,
-        "volume_usd": 63578804.919400394
+        "change_pct": -20.91,
+        "volume_usd": 61048007.849800006
       },
       {
-        "symbol": "JCTUSD",
-        "name": "JCT",
-        "change_pct": -19.17,
-        "volume_usd": 805809.9719999996
-      },
-      {
-        "symbol": "XPLUSD",
-        "name": "XPL",
-        "change_pct": -14.75,
-        "volume_usd": 290409.04649999994
+        "symbol": "MEMEUSD",
+        "name": "MEME",
+        "change_pct": -14.79,
+        "volume_usd": 2153316.1774399946
       },
       {
         "symbol": "BTWUSD",
         "name": "BTW",
-        "change_pct": -14.35,
-        "volume_usd": 8796376.590000018
+        "change_pct": -13.48,
+        "volume_usd": 5454574.755000021
       },
       {
-        "symbol": "ALLOUSD",
-        "name": "ALLO",
-        "change_pct": -12.41,
-        "volume_usd": 27601.4
+        "symbol": "FFUSD",
+        "name": "FF",
+        "change_pct": -10.73,
+        "volume_usd": 42906.159
+      },
+      {
+        "symbol": "XPLUSD",
+        "name": "XPL",
+        "change_pct": -9.79,
+        "volume_usd": 398813.57739999983
       }
     ],
     "top_volume": [
       {
         "symbol": "BTCUSD",
         "name": "BTC",
-        "change_pct": 0.72,
-        "volume_usd": 2792902325.346108
+        "change_pct": 6.25,
+        "volume_usd": 2486651210.50301
       },
       {
         "symbol": "ETHUSD",
         "name": "ETH",
-        "change_pct": 1.02,
-        "volume_usd": 1111447573.8825064
+        "change_pct": 4.23,
+        "volume_usd": 1056802493.1705016
       },
       {
         "symbol": "SOLUSD",
         "name": "SOL",
-        "change_pct": 4.84,
-        "volume_usd": 178912938.3066
-      },
-      {
-        "symbol": "XAUTUSD",
-        "name": "XAUT",
-        "change_pct": -0.17,
-        "volume_usd": 100172410.23329058
+        "change_pct": 8.2,
+        "volume_usd": 162879028.83700198
       },
       {
         "symbol": "EVAAUSD",
         "name": "EVAA",
-        "change_pct": -53.53,
-        "volume_usd": 63578804.919400394
+        "change_pct": -20.91,
+        "volume_usd": 61048007.849800006
+      },
+      {
+        "symbol": "XAUTUSD",
+        "name": "XAUT",
+        "change_pct": 0.14,
+        "volume_usd": 55818768.73194045
       }
     ]
   }
