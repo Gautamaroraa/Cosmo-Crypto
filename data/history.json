@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-08T12:10:13Z",
+    "generated_at": "2026-12-08T23:34:04Z",
     "total_days": 200,
     "version": "1.0"
   },
@@ -9,13 +9,13 @@
     "days_with_outcomes": 199,
     "overall_accuracy_pct": null,
     "sector_avg_scores": {
-      "L1": 61.7,
+      "L1": 61.8,
       "Payments": 60.9,
       "DeFi": 60.6,
       "Meme": 59.7,
       "L2": 59.7,
       "Gaming": 58.6,
-      "Emerging": 57.9,
+      "Emerging": 57.8,
       "Infra": 57.3,
       "AI": 56.6
     },
@@ -26,7 +26,7 @@
       "medium": null,
       "low": null
     },
-    "generated_at": "2026-12-08T12:10:13Z"
+    "generated_at": "2026-12-08T23:34:04Z"
   },
   "anomalies": [
     {
@@ -43498,7 +43498,7 @@
       "volatility_bias": "Low",
       "risk_level": "Very High",
       "strongest_sector": "Payments",
-      "weakest_sector": "Infra",
+      "weakest_sector": "Gaming",
       "moon_phase": "New Moon",
       "moon_phase_emoji": "\ud83c\udf11",
       "day_ruler": "Mars",
@@ -43516,7 +43516,7 @@
         },
         "Moon": {
           "rashi": "Scorpio",
-          "nakshatra": "Anuradha",
+          "nakshatra": "Jyeshtha",
           "retrograde": false
         },
         "Mars": {
@@ -43561,28 +43561,21 @@
             "Sun",
             "Moon"
           ],
-          "orb": 5.82
-        },
-        {
-          "planets": [
-            "Moon",
-            "Mercury"
-          ],
-          "orb": 7.33
+          "orb": 0.6
         },
         {
           "planets": [
             "Mars",
             "Jupiter"
           ],
-          "orb": 7.55
+          "orb": 7.7
         },
         {
           "planets": [
             "Jupiter",
             "Ketu"
           ],
-          "orb": 2.9
+          "orb": 2.94
         }
       ],
       "aspects": [
@@ -43592,7 +43585,7 @@
             "Rahu"
           ],
           "aspect": "Sextile",
-          "orb": 7.68
+          "orb": 7.17
         },
         {
           "planets": [
@@ -43600,23 +43593,23 @@
             "Ketu"
           ],
           "aspect": "Trine",
-          "orb": 7.68
+          "orb": 7.17
         },
         {
           "planets": [
             "Moon",
-            "Mars"
+            "Rahu"
           ],
-          "aspect": "Square",
-          "orb": 6.04
+          "aspect": "Sextile",
+          "orb": 7.77
         },
         {
           "planets": [
             "Moon",
-            "Saturn"
+            "Ketu"
           ],
           "aspect": "Trine",
-          "orb": 2.65
+          "orb": 7.77
         },
         {
           "planets": [
@@ -43624,7 +43617,7 @@
             "Mercury"
           ],
           "aspect": "Square",
-          "orb": 1.28
+          "orb": 0.71
         },
         {
           "planets": [
@@ -43632,7 +43625,7 @@
             "Venus"
           ],
           "aspect": "Sextile",
-          "orb": 1.72
+          "orb": 1.53
         },
         {
           "planets": [
@@ -43640,7 +43633,7 @@
             "Jupiter"
           ],
           "aspect": "Square",
-          "orb": 6.27
+          "orb": 6.99
         },
         {
           "planets": [
@@ -43648,7 +43641,7 @@
             "Saturn"
           ],
           "aspect": "Trine",
-          "orb": 4.67
+          "orb": 3.95
         },
         {
           "planets": [
@@ -43656,7 +43649,7 @@
             "Venus"
           ],
           "aspect": "Sextile",
-          "orb": 5.84
+          "orb": 6.17
         },
         {
           "planets": [
@@ -43664,7 +43657,7 @@
             "Rahu"
           ],
           "aspect": "Opposition",
-          "orb": 2.9
+          "orb": 2.94
         },
         {
           "planets": [
@@ -43677,31 +43670,31 @@
       ],
       "breadth_ratio": 0.0,
       "advancing": 0,
-      "declining": 1521,
+      "declining": 1549,
       "top_sectors": [
         {
           "name": "Payments",
-          "cosmo_score": 64.2,
-          "astro_bias": "Neutral"
-        },
-        {
-          "name": "Gaming",
-          "cosmo_score": 62.4,
-          "astro_bias": "Bearish"
-        },
-        {
-          "name": "Emerging",
-          "cosmo_score": 59.4,
+          "cosmo_score": 66.1,
           "astro_bias": "Neutral"
         },
         {
           "name": "L1",
-          "cosmo_score": 56.7,
+          "cosmo_score": 65.4,
           "astro_bias": "Neutral"
         },
         {
+          "name": "DeFi",
+          "cosmo_score": 64.0,
+          "astro_bias": "Bearish"
+        },
+        {
           "name": "Meme",
-          "cosmo_score": 56.0,
+          "cosmo_score": 60.3,
+          "astro_bias": "Neutral"
+        },
+        {
+          "name": "AI",
+          "cosmo_score": 59.5,
           "astro_bias": "Neutral"
         }
       ],
@@ -43711,7 +43704,7 @@
         "Moon moving Scorpio to Sagittarius within 3 days",
         "New Moon - New cycle. Accumulation phase.",
         "Day of Mars - favors L1, Meme",
-        "High funding rates: ADA, SUI, NEAR \u2014 longs crowded"
+        "High funding rates: DOT, AIN, LIT \u2014 longs crowded"
       ],
       "nifty50": null,
       "nifty50_change_pct": null,
