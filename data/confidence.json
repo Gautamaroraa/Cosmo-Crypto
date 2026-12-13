@@ -1,14 +1,17 @@
 {
   "meta": {
-    "date": "2026-12-12",
-    "generated_at": "2026-12-12T11:24:15Z",
-    "total_days": 204
+    "date": "2026-12-13",
+    "generated_at": "2026-12-13T03:09:10Z",
+    "total_days": 205
   },
   "today": {
-    "confidence_score": 50,
-    "confidence_level": "Low Confidence",
+    "confidence_score": 38,
+    "confidence_level": "Very Low Confidence",
     "factors": [],
-    "warnings": []
+    "warnings": [
+      "High risk day \u2014 use tighter stop losses",
+      "Jupiter retrograde \u2014 signals may be unreliable"
+    ]
   },
   "calibration": {
     "status": "calculated",
@@ -54,11 +57,11 @@
   "refinement_suggestions": {
     "status": "calculated",
     "suggestions": [],
-    "based_on": 203
+    "based_on": 204
   },
   "data_quality": {
-    "days_total": 204,
-    "days_with_outcomes": 203,
+    "days_total": 205,
+    "days_with_outcomes": 204,
     "calibration_ready": true,
     "refinement_ready": true,
     "full_confidence_ready": true
