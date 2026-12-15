@@ -1,11 +1,11 @@
 {
   "meta": {
-    "date": "2026-12-14",
-    "generated_at": "2026-12-14T07:12:41Z"
+    "date": "2026-12-15",
+    "generated_at": "2026-12-15T03:40:32Z"
   },
   "today_conditions": {
     "sun_rashi": "Scorpio",
-    "moon_rashi": "Capricorn",
+    "moon_rashi": "Aquarius",
     "mars_rashi": "Leo",
     "mercury_rashi": "Scorpio",
     "jupiter_rashi": "Leo",
@@ -18,10 +18,10 @@
     "saturn_retro": false,
     "moon_phase": "Waxing Crescent",
     "moon_nakshatra": "Dhanishtha",
-    "day_ruler": "Moon",
+    "day_ruler": "Mars",
     "market_direction": "Bearish",
     "volatility_bias": "Low",
-    "strongest_sector": "L1",
+    "strongest_sector": "Meme",
     "cosmo_score_bucket": "low",
     "breadth_bucket": "bear"
   },
@@ -41,47 +41,47 @@
     "top_sectors_on_similar_days": [
       {
         "name": "L1",
-        "avg_score": 65.8
-      },
-      {
-        "name": "L2",
-        "avg_score": 64.2
-      },
-      {
-        "name": "Meme",
-        "avg_score": 61.4
+        "avg_score": 67.7
       },
       {
         "name": "Payments",
-        "avg_score": 61.0
+        "avg_score": 65.9
       },
       {
-        "name": "Emerging",
+        "name": "L2",
+        "avg_score": 65.4
+      },
+      {
+        "name": "Meme",
         "avg_score": 60.7
+      },
+      {
+        "name": "DeFi",
+        "avg_score": 60.4
       }
     ],
     "recurring_stocks": [],
     "moon_phase_pattern": {
       "Waxing Crescent": 5,
-      "Waning Crescent": 1,
-      "Waxing Gibbous": 1,
-      "Waning Gibbous": 1,
+      "New Moon": 1,
+      "First Quarter": 1,
+      "Full Moon": 1,
       "Last Quarter": 1
     }
   },
   "narratives": [
     "Market was Bearish on most similar past days (0B / 9Bear / 0N).",
-    "Strongest sectors on similar days: L1, L2, Meme.",
-    "Mars in Leo + Day of Moon is the dominant sky signature today."
+    "Strongest sectors on similar days: L1, Payments, L2.",
+    "Mars in Leo + Day of Mars is the dominant sky signature today."
   ],
   "similar_days": [
     {
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "similarity_pct": 100.0,
       "cosmo_score": 33.2,
       "moon_phase": "Waxing Crescent",
-      "day_ruler": "Moon",
-      "strongest_sector": "L1",
+      "day_ruler": "Mars",
+      "strongest_sector": "Meme",
       "market_direction": "Bearish",
       "outcome_accuracy": null,
       "explanation": {
@@ -98,7 +98,7 @@
     },
     {
       "date": "2026-12-13",
-      "similarity_pct": 89.3,
+      "similarity_pct": 88.4,
       "cosmo_score": 33.2,
       "moon_phase": "Waxing Crescent",
       "day_ruler": "Sun",
@@ -106,7 +106,7 @@
       "market_direction": "Bearish",
       "outcome_accuracy": null,
       "explanation": {
-        "similarity_pct": 89.3,
+        "similarity_pct": 88.4,
         "matched": [
           "Mars in Leo",
           "Jupiter in Leo",
@@ -115,21 +115,22 @@
           "Moon phase Waxing Crescent"
         ],
         "different": [
-          "Day ruler: Sun \u2192 now Moon"
+          "Day ruler: Sun \u2192 now Mars",
+          "Moon in: Capricorn \u2192 now Aquarius"
         ]
       }
     },
     {
-      "date": "2026-12-12",
-      "similarity_pct": 84.8,
-      "cosmo_score": 34.0,
+      "date": "2026-12-14",
+      "similarity_pct": 88.4,
+      "cosmo_score": 33.2,
       "moon_phase": "Waxing Crescent",
-      "day_ruler": "Saturn",
-      "strongest_sector": "L2",
+      "day_ruler": "Moon",
+      "strongest_sector": "L1",
       "market_direction": "Bearish",
       "outcome_accuracy": null,
       "explanation": {
-        "similarity_pct": 84.8,
+        "similarity_pct": 88.4,
         "matched": [
           "Mars in Leo",
           "Jupiter in Leo",
@@ -138,7 +139,8 @@
           "Moon phase Waxing Crescent"
         ],
         "different": [
-          "Day ruler: Saturn \u2192 now Moon"
+          "Day ruler: Moon \u2192 now Mars",
+          "Moon in: Capricorn \u2192 now Aquarius"
         ]
       }
     },
@@ -161,22 +163,22 @@
           "Moon phase Waxing Crescent"
         ],
         "different": [
-          "Day ruler: Venus \u2192 now Moon",
-          "Moon in: Sagittarius \u2192 now Capricorn"
+          "Day ruler: Venus \u2192 now Mars",
+          "Moon in: Sagittarius \u2192 now Aquarius"
         ]
       }
     },
     {
-      "date": "2026-11-16",
-      "similarity_pct": 76.8,
-      "cosmo_score": 33.2,
+      "date": "2026-12-12",
+      "similarity_pct": 81.2,
+      "cosmo_score": 34.0,
       "moon_phase": "Waxing Crescent",
-      "day_ruler": "Moon",
-      "strongest_sector": "Meme",
+      "day_ruler": "Saturn",
+      "strongest_sector": "L2",
       "market_direction": "Bearish",
       "outcome_accuracy": null,
       "explanation": {
-        "similarity_pct": 76.8,
+        "similarity_pct": 81.2,
         "matched": [
           "Mars in Leo",
           "Jupiter in Leo",
@@ -184,7 +186,10 @@
           "Sun in Scorpio",
           "Moon phase Waxing Crescent"
         ],
-        "different": []
+        "different": [
+          "Day ruler: Saturn \u2192 now Mars",
+          "Moon in: Capricorn \u2192 now Aquarius"
+        ]
       }
     }
   ]
