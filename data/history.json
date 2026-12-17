@@ -1,20 +1,20 @@
 {
   "meta": {
-    "generated_at": "2026-12-16T20:18:17Z",
-    "total_days": 208,
+    "generated_at": "2026-12-17T01:32:31Z",
+    "total_days": 209,
     "version": "1.0"
   },
   "statistics": {
-    "total_days": 208,
-    "days_with_outcomes": 207,
+    "total_days": 209,
+    "days_with_outcomes": 208,
     "overall_accuracy_pct": null,
     "sector_avg_scores": {
       "L1": 61.9,
-      "Payments": 61.0,
+      "Payments": 60.9,
       "DeFi": 60.5,
       "Meme": 59.6,
       "L2": 59.6,
-      "Gaming": 58.5,
+      "Gaming": 58.6,
       "Emerging": 57.7,
       "Infra": 57.4,
       "AI": 56.3
@@ -26,7 +26,7 @@
       "medium": null,
       "low": null
     },
-    "generated_at": "2026-12-16T20:18:17Z"
+    "generated_at": "2026-12-17T01:32:31Z"
   },
   "anomalies": [
     {
@@ -45382,6 +45382,210 @@
         "Waxing Crescent - Building momentum. Altcoin season energy.",
         "Day of Mercury - favors DeFi, L2",
         "High funding rates: POL, MANTA, SKL \u2014 longs crowded"
+      ],
+      "nifty50": null,
+      "nifty50_change_pct": null,
+      "outcomes": {
+        "status": "calculated",
+        "next_date": "2026-12-17",
+        "stocks": {},
+        "accuracy_pct": null,
+        "correct_calls": 0,
+        "total_calls": 0
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "day_cosmo_score": 33.2,
+      "market_direction": "Bearish",
+      "volatility_bias": "Low",
+      "risk_level": "High",
+      "strongest_sector": "Gaming",
+      "weakest_sector": "L2",
+      "moon_phase": "Waxing Crescent",
+      "moon_phase_emoji": "\ud83c\udf12",
+      "day_ruler": "Jupiter",
+      "astro_score": 55,
+      "retrograde_planets": [
+        "Jupiter",
+        "Rahu",
+        "Ketu"
+      ],
+      "planets": {
+        "Sun": {
+          "rashi": "Sagittarius",
+          "nakshatra": "Mula",
+          "retrograde": false
+        },
+        "Moon": {
+          "rashi": "Aquarius",
+          "nakshatra": "Purva Bhadrapada",
+          "retrograde": false
+        },
+        "Mars": {
+          "rashi": "Leo",
+          "nakshatra": "Magha",
+          "retrograde": false
+        },
+        "Mercury": {
+          "rashi": "Scorpio",
+          "nakshatra": "Jyeshtha",
+          "retrograde": false
+        },
+        "Jupiter": {
+          "rashi": "Leo",
+          "nakshatra": "Magha",
+          "retrograde": true
+        },
+        "Venus": {
+          "rashi": "Libra",
+          "nakshatra": "Swati",
+          "retrograde": false
+        },
+        "Saturn": {
+          "rashi": "Pisces",
+          "nakshatra": "Uttara Bhadrapada",
+          "retrograde": false
+        },
+        "Rahu": {
+          "rashi": "Capricorn",
+          "nakshatra": "Dhanishtha",
+          "retrograde": true
+        },
+        "Ketu": {
+          "rashi": "Cancer",
+          "nakshatra": "Ashlesha",
+          "retrograde": true
+        }
+      },
+      "conjunctions": [
+        {
+          "planets": [
+            "Jupiter",
+            "Ketu"
+          ],
+          "orb": 3.36
+        }
+      ],
+      "aspects": [
+        {
+          "planets": [
+            "Sun",
+            "Moon"
+          ],
+          "aspect": "Square",
+          "orb": 2.03
+        },
+        {
+          "planets": [
+            "Sun",
+            "Jupiter"
+          ],
+          "aspect": "Trine",
+          "orb": 1.89
+        },
+        {
+          "planets": [
+            "Sun",
+            "Rahu"
+          ],
+          "aspect": "Sextile",
+          "orb": 1.48
+        },
+        {
+          "planets": [
+            "Sun",
+            "Ketu"
+          ],
+          "aspect": "Trine",
+          "orb": 1.48
+        },
+        {
+          "planets": [
+            "Moon",
+            "Mercury"
+          ],
+          "aspect": "Square",
+          "orb": 6.66
+        },
+        {
+          "planets": [
+            "Mars",
+            "Venus"
+          ],
+          "aspect": "Sextile",
+          "orb": 2.53
+        },
+        {
+          "planets": [
+            "Mercury",
+            "Rahu"
+          ],
+          "aspect": "Sextile",
+          "orb": 7.22
+        },
+        {
+          "planets": [
+            "Mercury",
+            "Ketu"
+          ],
+          "aspect": "Trine",
+          "orb": 7.22
+        },
+        {
+          "planets": [
+            "Jupiter",
+            "Rahu"
+          ],
+          "aspect": "Opposition",
+          "orb": 3.36
+        },
+        {
+          "planets": [
+            "Rahu",
+            "Ketu"
+          ],
+          "aspect": "Opposition",
+          "orb": 0.0
+        }
+      ],
+      "breadth_ratio": 0.0,
+      "advancing": 0,
+      "declining": 1438,
+      "top_sectors": [
+        {
+          "name": "Gaming",
+          "cosmo_score": 61.9,
+          "astro_bias": "Neutral"
+        },
+        {
+          "name": "Payments",
+          "cosmo_score": 58.8,
+          "astro_bias": "Neutral"
+        },
+        {
+          "name": "AI",
+          "cosmo_score": 58.5,
+          "astro_bias": "Neutral"
+        },
+        {
+          "name": "Emerging",
+          "cosmo_score": 57.7,
+          "astro_bias": "Neutral"
+        },
+        {
+          "name": "DeFi",
+          "cosmo_score": 56.3,
+          "astro_bias": "Neutral"
+        }
+      ],
+      "top_stocks": [],
+      "key_signals": [
+        "Retrograde: Jupiter, Rahu, Ketu",
+        "Moon moving Aquarius to Aries within 3 days",
+        "Waxing Crescent - Building momentum. Altcoin season energy.",
+        "Day of Jupiter - favors L1, DeFi",
+        "High funding rates: SPX, SKYAI, VANA \u2014 longs crowded"
       ],
       "nifty50": null,
       "nifty50_change_pct": null,
