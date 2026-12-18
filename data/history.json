@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-18T15:22:15Z",
+    "generated_at": "2026-12-18T23:27:21Z",
     "total_days": 210,
     "version": "1.0"
   },
@@ -11,12 +11,12 @@
     "sector_avg_scores": {
       "L1": 61.9,
       "Payments": 61.0,
-      "DeFi": 60.5,
+      "DeFi": 60.6,
       "Meme": 59.8,
       "L2": 59.6,
-      "Gaming": 58.6,
+      "Gaming": 58.7,
       "Emerging": 57.8,
-      "Infra": 57.5,
+      "Infra": 57.4,
       "AI": 56.4
     },
     "moon_phase_accuracy": {},
@@ -26,7 +26,7 @@
       "medium": null,
       "low": null
     },
-    "generated_at": "2026-12-18T15:22:15Z"
+    "generated_at": "2026-12-18T23:27:21Z"
   },
   "anomalies": [
     {
@@ -45596,7 +45596,7 @@
       "volatility_bias": "Low",
       "risk_level": "High",
       "strongest_sector": "Meme",
-      "weakest_sector": "L1",
+      "weakest_sector": "Infra",
       "moon_phase": "First Quarter",
       "moon_phase_emoji": "\ud83c\udf13",
       "day_ruler": "Venus",
@@ -45659,21 +45659,14 @@
             "Sun",
             "Mercury"
           ],
-          "orb": 7.85
-        },
-        {
-          "planets": [
-            "Moon",
-            "Saturn"
-          ],
-          "orb": 5.5
+          "orb": 7.67
         },
         {
           "planets": [
             "Jupiter",
             "Ketu"
           ],
-          "orb": 3.42
+          "orb": 3.43
         }
       ],
       "aspects": [
@@ -45683,7 +45676,7 @@
             "Jupiter"
           ],
           "aspect": "Trine",
-          "orb": 0.26
+          "orb": 0.09
         },
         {
           "planets": [
@@ -45691,7 +45684,7 @@
             "Rahu"
           ],
           "aspect": "Sextile",
-          "orb": 3.16
+          "orb": 3.52
         },
         {
           "planets": [
@@ -45699,7 +45692,7 @@
             "Ketu"
           ],
           "aspect": "Trine",
-          "orb": 3.16
+          "orb": 3.52
         },
         {
           "planets": [
@@ -45707,7 +45700,23 @@
             "Mercury"
           ],
           "aspect": "Trine",
-          "orb": 5.38
+          "orb": 1.39
+        },
+        {
+          "planets": [
+            "Moon",
+            "Rahu"
+          ],
+          "aspect": "Sextile",
+          "orb": 5.54
+        },
+        {
+          "planets": [
+            "Moon",
+            "Ketu"
+          ],
+          "aspect": "Trine",
+          "orb": 5.54
         },
         {
           "planets": [
@@ -45715,7 +45724,15 @@
             "Venus"
           ],
           "aspect": "Sextile",
-          "orb": 3.49
+          "orb": 3.71
+        },
+        {
+          "planets": [
+            "Mercury",
+            "Jupiter"
+          ],
+          "aspect": "Trine",
+          "orb": 7.58
         },
         {
           "planets": [
@@ -45723,7 +45740,7 @@
             "Rahu"
           ],
           "aspect": "Sextile",
-          "orb": 4.69
+          "orb": 4.15
         },
         {
           "planets": [
@@ -45731,7 +45748,7 @@
             "Ketu"
           ],
           "aspect": "Trine",
-          "orb": 4.69
+          "orb": 4.15
         },
         {
           "planets": [
@@ -45739,7 +45756,7 @@
             "Rahu"
           ],
           "aspect": "Opposition",
-          "orb": 3.42
+          "orb": 3.43
         },
         {
           "planets": [
@@ -45752,32 +45769,32 @@
       ],
       "breadth_ratio": 0.0,
       "advancing": 0,
-      "declining": 1315,
+      "declining": 1327,
       "top_sectors": [
         {
           "name": "Meme",
+          "cosmo_score": 70.7,
+          "astro_bias": "Bullish"
+        },
+        {
+          "name": "Gaming",
           "cosmo_score": 67.5,
           "astro_bias": "Bullish"
         },
         {
-          "name": "AI",
-          "cosmo_score": 64.2,
+          "name": "Payments",
+          "cosmo_score": 66.6,
           "astro_bias": "Neutral"
-        },
-        {
-          "name": "Gaming",
-          "cosmo_score": 63.0,
-          "astro_bias": "Bullish"
         },
         {
           "name": "DeFi",
-          "cosmo_score": 60.5,
+          "cosmo_score": 65.6,
           "astro_bias": "Neutral"
         },
         {
-          "name": "Infra",
-          "cosmo_score": 60.4,
-          "astro_bias": "Bearish"
+          "name": "AI",
+          "cosmo_score": 65.6,
+          "astro_bias": "Neutral"
         }
       ],
       "top_stocks": [],
@@ -45786,7 +45803,7 @@
         "Moon moving Pisces to Taurus within 3 days",
         "First Quarter - Strong momentum. Trend entries favored.",
         "Day of Venus - favors Meme, Gaming",
-        "High funding rates: DOGE, GOAT, FARTCOIN \u2014 longs crowded"
+        "High funding rates: GOAT, WIF, ENJ \u2014 longs crowded"
       ],
       "nifty50": null,
       "nifty50_change_pct": null,
