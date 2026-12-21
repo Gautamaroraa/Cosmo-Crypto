@@ -1,11 +1,11 @@
 {
   "meta": {
     "date": "2026-12-21",
-    "generated_at": "2026-12-21T08:54:50Z"
+    "generated_at": "2026-12-21T18:40:05Z"
   },
   "today_conditions": {
     "sun_rashi": "Sagittarius",
-    "moon_rashi": "Aries",
+    "moon_rashi": "Taurus",
     "mars_rashi": "Leo",
     "mercury_rashi": "Scorpio",
     "jupiter_rashi": "Leo",
@@ -21,7 +21,7 @@
     "day_ruler": "Moon",
     "market_direction": "Bearish",
     "volatility_bias": "Low",
-    "strongest_sector": "Emerging",
+    "strongest_sector": "Gaming",
     "cosmo_score_bucket": "low",
     "breadth_bucket": "bear"
   },
@@ -63,8 +63,8 @@
     "recurring_stocks": [],
     "moon_phase_pattern": {
       "Waxing Gibbous": 2,
-      "First Quarter": 3,
-      "Waxing Crescent": 4
+      "Waxing Crescent": 4,
+      "First Quarter": 3
     }
   },
   "narratives": [
@@ -79,7 +79,7 @@
       "cosmo_score": 33.2,
       "moon_phase": "Waxing Gibbous",
       "day_ruler": "Moon",
-      "strongest_sector": "Emerging",
+      "strongest_sector": "Gaming",
       "market_direction": "Bearish",
       "outcome_accuracy": null,
       "explanation": {
@@ -96,7 +96,7 @@
     },
     {
       "date": "2026-12-20",
-      "similarity_pct": 89.3,
+      "similarity_pct": 85.7,
       "cosmo_score": 33.2,
       "moon_phase": "Waxing Gibbous",
       "day_ruler": "Sun",
@@ -104,7 +104,7 @@
       "market_direction": "Bearish",
       "outcome_accuracy": null,
       "explanation": {
-        "similarity_pct": 89.3,
+        "similarity_pct": 85.7,
         "matched": [
           "Mars in Leo",
           "Jupiter in Leo",
@@ -113,31 +113,8 @@
           "Moon phase Waxing Gibbous"
         ],
         "different": [
-          "Day ruler: Sun \u2192 now Moon"
-        ]
-      }
-    },
-    {
-      "date": "2026-12-19",
-      "similarity_pct": 83.0,
-      "cosmo_score": 33.2,
-      "moon_phase": "First Quarter",
-      "day_ruler": "Saturn",
-      "strongest_sector": "Meme",
-      "market_direction": "Bearish",
-      "outcome_accuracy": null,
-      "explanation": {
-        "similarity_pct": 83.0,
-        "matched": [
-          "Mars in Leo",
-          "Jupiter in Leo",
-          "Saturn in Pisces",
-          "Sun in Sagittarius",
-          "Mercury retrograde False"
-        ],
-        "different": [
-          "Moon phase: First Quarter \u2192 now Waxing Gibbous",
-          "Day ruler: Saturn \u2192 now Moon"
+          "Day ruler: Sun \u2192 now Moon",
+          "Moon in: Aries \u2192 now Taurus"
         ]
       }
     },
@@ -162,7 +139,7 @@
         "different": [
           "Moon phase: Waxing Crescent \u2192 now Waxing Gibbous",
           "Day ruler: Mercury \u2192 now Moon",
-          "Moon in: Aquarius \u2192 now Aries"
+          "Moon in: Aquarius \u2192 now Taurus"
         ]
       }
     },
@@ -187,7 +164,32 @@
         "different": [
           "Moon phase: First Quarter \u2192 now Waxing Gibbous",
           "Day ruler: Jupiter \u2192 now Moon",
-          "Moon in: Pisces \u2192 now Aries"
+          "Moon in: Pisces \u2192 now Taurus"
+        ]
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "similarity_pct": 79.5,
+      "cosmo_score": 33.2,
+      "moon_phase": "First Quarter",
+      "day_ruler": "Venus",
+      "strongest_sector": "Meme",
+      "market_direction": "Bearish",
+      "outcome_accuracy": null,
+      "explanation": {
+        "similarity_pct": 79.5,
+        "matched": [
+          "Mars in Leo",
+          "Jupiter in Leo",
+          "Saturn in Pisces",
+          "Sun in Sagittarius",
+          "Mercury retrograde False"
+        ],
+        "different": [
+          "Moon phase: First Quarter \u2192 now Waxing Gibbous",
+          "Day ruler: Venus \u2192 now Moon",
+          "Moon in: Pisces \u2192 now Taurus"
         ]
       }
     }
