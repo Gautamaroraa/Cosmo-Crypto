@@ -1,11 +1,11 @@
 {
   "meta": {
     "date": "2026-12-23",
-    "generated_at": "2026-12-23T07:16:01Z"
+    "generated_at": "2026-12-23T14:58:39Z"
   },
   "today_conditions": {
     "sun_rashi": "Sagittarius",
-    "moon_rashi": "Taurus",
+    "moon_rashi": "Gemini",
     "mars_rashi": "Leo",
     "mercury_rashi": "Sagittarius",
     "jupiter_rashi": "Leo",
@@ -21,7 +21,7 @@
     "day_ruler": "Mercury",
     "market_direction": "Bearish",
     "volatility_bias": "Low",
-    "strongest_sector": "Gaming",
+    "strongest_sector": "Emerging",
     "cosmo_score_bucket": "low",
     "breadth_bucket": "bear"
   },
@@ -41,15 +41,15 @@
     "top_sectors_on_similar_days": [
       {
         "name": "L1",
-        "avg_score": 65.3
-      },
-      {
-        "name": "Meme",
-        "avg_score": 63.8
+        "avg_score": 68.5
       },
       {
         "name": "Payments",
-        "avg_score": 63.6
+        "avg_score": 64.9
+      },
+      {
+        "name": "Meme",
+        "avg_score": 63.3
       },
       {
         "name": "Emerging",
@@ -63,14 +63,13 @@
     "recurring_stocks": [],
     "moon_phase_pattern": {
       "Waxing Gibbous": 3,
-      "Waxing Crescent": 2,
-      "First Quarter": 3,
-      "Waning Gibbous": 1
+      "Waxing Crescent": 3,
+      "First Quarter": 3
     }
   },
   "narratives": [
     "Market was Bearish on most similar past days (0B / 9Bear / 0N).",
-    "Strongest sectors on similar days: L1, Meme, Payments.",
+    "Strongest sectors on similar days: L1, Payments, Meme.",
     "Mars in Leo + Day of Mercury is the dominant sky signature today."
   ],
   "similar_days": [
@@ -80,7 +79,7 @@
       "cosmo_score": 33.2,
       "moon_phase": "Waxing Gibbous",
       "day_ruler": "Mercury",
-      "strongest_sector": "Gaming",
+      "strongest_sector": "Emerging",
       "market_direction": "Bearish",
       "outcome_accuracy": null,
       "explanation": {
@@ -97,7 +96,7 @@
     },
     {
       "date": "2026-12-22",
-      "similarity_pct": 89.3,
+      "similarity_pct": 88.4,
       "cosmo_score": 33.2,
       "moon_phase": "Waxing Gibbous",
       "day_ruler": "Mars",
@@ -105,7 +104,7 @@
       "market_direction": "Bearish",
       "outcome_accuracy": null,
       "explanation": {
-        "similarity_pct": 89.3,
+        "similarity_pct": 88.4,
         "matched": [
           "Mars in Leo",
           "Jupiter in Leo",
@@ -114,30 +113,8 @@
           "Moon phase Waxing Gibbous"
         ],
         "different": [
-          "Day ruler: Mars \u2192 now Mercury"
-        ]
-      }
-    },
-    {
-      "date": "2026-12-21",
-      "similarity_pct": 87.5,
-      "cosmo_score": 33.2,
-      "moon_phase": "Waxing Gibbous",
-      "day_ruler": "Moon",
-      "strongest_sector": "Gaming",
-      "market_direction": "Bearish",
-      "outcome_accuracy": null,
-      "explanation": {
-        "similarity_pct": 87.5,
-        "matched": [
-          "Mars in Leo",
-          "Jupiter in Leo",
-          "Saturn in Pisces",
-          "Sun in Sagittarius",
-          "Moon phase Waxing Gibbous"
-        ],
-        "different": [
-          "Day ruler: Moon \u2192 now Mercury"
+          "Day ruler: Mars \u2192 now Mercury",
+          "Moon in: Taurus \u2192 now Gemini"
         ]
       }
     },
@@ -161,7 +138,31 @@
         ],
         "different": [
           "Day ruler: Sun \u2192 now Mercury",
-          "Moon in: Aries \u2192 now Taurus"
+          "Moon in: Aries \u2192 now Gemini"
+        ]
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "similarity_pct": 81.2,
+      "cosmo_score": 33.2,
+      "moon_phase": "Waxing Gibbous",
+      "day_ruler": "Moon",
+      "strongest_sector": "Gaming",
+      "market_direction": "Bearish",
+      "outcome_accuracy": null,
+      "explanation": {
+        "similarity_pct": 81.2,
+        "matched": [
+          "Mars in Leo",
+          "Jupiter in Leo",
+          "Saturn in Pisces",
+          "Sun in Sagittarius",
+          "Moon phase Waxing Gibbous"
+        ],
+        "different": [
+          "Day ruler: Moon \u2192 now Mercury",
+          "Moon in: Taurus \u2192 now Gemini"
         ]
       }
     },
@@ -185,7 +186,7 @@
         ],
         "different": [
           "Moon phase: Waxing Crescent \u2192 now Waxing Gibbous",
-          "Moon in: Aquarius \u2192 now Taurus"
+          "Moon in: Aquarius \u2192 now Gemini"
         ]
       }
     }
