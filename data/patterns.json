@@ -1,7 +1,7 @@
 {
   "meta": {
     "date": "2026-12-27",
-    "generated_at": "2026-12-27T00:48:58Z"
+    "generated_at": "2026-12-27T06:53:26Z"
   },
   "today_conditions": {
     "sun_rashi": "Sagittarius",
@@ -21,7 +21,7 @@
     "day_ruler": "Sun",
     "market_direction": "Bearish",
     "volatility_bias": "Low",
-    "strongest_sector": "Infra",
+    "strongest_sector": "Emerging",
     "cosmo_score_bucket": "low",
     "breadth_bucket": "bear"
   },
@@ -81,7 +81,7 @@
       "cosmo_score": 31.8,
       "moon_phase": "Waning Gibbous",
       "day_ruler": "Sun",
-      "strongest_sector": "Infra",
+      "strongest_sector": "Emerging",
       "market_direction": "Bearish",
       "outcome_accuracy": null,
       "explanation": {
@@ -143,32 +143,8 @@
       }
     },
     {
-      "date": "2026-12-20",
-      "similarity_pct": 80.4,
-      "cosmo_score": 33.2,
-      "moon_phase": "Waxing Gibbous",
-      "day_ruler": "Sun",
-      "strongest_sector": "Meme",
-      "market_direction": "Bearish",
-      "outcome_accuracy": null,
-      "explanation": {
-        "similarity_pct": 80.4,
-        "matched": [
-          "Mars in Leo",
-          "Jupiter in Leo",
-          "Saturn in Pisces",
-          "Sun in Sagittarius",
-          "Day ruler Sun"
-        ],
-        "different": [
-          "Moon phase: Waxing Gibbous \u2192 now Waning Gibbous",
-          "Moon in: Aries \u2192 now Cancer"
-        ]
-      }
-    },
-    {
       "date": "2026-12-22",
-      "similarity_pct": 79.5,
+      "similarity_pct": 82.1,
       "cosmo_score": 33.2,
       "moon_phase": "Waxing Gibbous",
       "day_ruler": "Mars",
@@ -176,7 +152,7 @@
       "market_direction": "Bearish",
       "outcome_accuracy": null,
       "explanation": {
-        "similarity_pct": 79.5,
+        "similarity_pct": 82.1,
         "matched": [
           "Mars in Leo",
           "Jupiter in Leo",
@@ -188,6 +164,31 @@
           "Moon phase: Waxing Gibbous \u2192 now Waning Gibbous",
           "Day ruler: Mars \u2192 now Sun",
           "Moon in: Taurus \u2192 now Cancer"
+        ]
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "similarity_pct": 82.1,
+      "cosmo_score": 31.0,
+      "moon_phase": "Full Moon",
+      "day_ruler": "Jupiter",
+      "strongest_sector": "Emerging",
+      "market_direction": "Bearish",
+      "outcome_accuracy": null,
+      "explanation": {
+        "similarity_pct": 82.1,
+        "matched": [
+          "Mars in Leo",
+          "Jupiter in Leo",
+          "Saturn in Pisces",
+          "Sun in Sagittarius",
+          "Mercury retrograde False"
+        ],
+        "different": [
+          "Moon phase: Full Moon \u2192 now Waning Gibbous",
+          "Day ruler: Jupiter \u2192 now Sun",
+          "Moon in: Gemini \u2192 now Cancer"
         ]
       }
     }
