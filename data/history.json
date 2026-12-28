@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-28T02:42:11Z",
+    "generated_at": "2026-12-28T10:25:53Z",
     "total_days": 220,
     "version": "1.0"
   },
@@ -10,11 +10,11 @@
     "overall_accuracy_pct": null,
     "sector_avg_scores": {
       "L1": 61.9,
-      "Payments": 61.0,
+      "Payments": 60.8,
       "DeFi": 60.3,
       "L2": 59.6,
       "Meme": 59.3,
-      "Gaming": 58.0,
+      "Gaming": 58.3,
       "Emerging": 57.7,
       "Infra": 56.7,
       "AI": 56.0
@@ -26,7 +26,7 @@
       "medium": null,
       "low": null
     },
-    "generated_at": "2026-12-28T02:42:11Z"
+    "generated_at": "2026-12-28T10:25:53Z"
   },
   "anomalies": [
     {
@@ -47967,8 +47967,8 @@
       "market_direction": "Bearish",
       "volatility_bias": "Low",
       "risk_level": "High",
-      "strongest_sector": "Payments",
-      "weakest_sector": "Infra",
+      "strongest_sector": "Emerging",
+      "weakest_sector": "DeFi",
       "moon_phase": "Waning Gibbous",
       "moon_phase_emoji": "\ud83c\udf16",
       "day_ruler": "Moon",
@@ -48031,21 +48031,14 @@
             "Sun",
             "Mercury"
           ],
-          "orb": 2.65
+          "orb": 2.47
         },
         {
           "planets": [
             "Moon",
             "Mars"
           ],
-          "orb": 6.7
-        },
-        {
-          "planets": [
-            "Moon",
-            "Jupiter"
-          ],
-          "orb": 5.99
+          "orb": 2.2
         },
         {
           "planets": [
@@ -48062,7 +48055,7 @@
             "Moon"
           ],
           "aspect": "Trine",
-          "orb": 3.71
+          "orb": 0.51
         },
         {
           "planets": [
@@ -48070,7 +48063,7 @@
             "Mars"
           ],
           "aspect": "Trine",
-          "orb": 2.99
+          "orb": 2.71
         },
         {
           "planets": [
@@ -48078,7 +48071,7 @@
             "Saturn"
           ],
           "aspect": "Square",
-          "orb": 1.84
+          "orb": 1.52
         },
         {
           "planets": [
@@ -48086,7 +48079,7 @@
             "Mercury"
           ],
           "aspect": "Trine",
-          "orb": 1.06
+          "orb": 2.98
         },
         {
           "planets": [
@@ -48094,7 +48087,7 @@
             "Mercury"
           ],
           "aspect": "Trine",
-          "orb": 5.64
+          "orb": 5.18
         },
         {
           "planets": [
@@ -48102,7 +48095,7 @@
             "Jupiter"
           ],
           "aspect": "Trine",
-          "orb": 7.05
+          "orb": 7.58
         },
         {
           "planets": [
@@ -48110,7 +48103,7 @@
             "Saturn"
           ],
           "aspect": "Square",
-          "orb": 4.49
+          "orb": 3.99
         },
         {
           "planets": [
@@ -48118,7 +48111,7 @@
             "Venus"
           ],
           "aspect": "Square",
-          "orb": 6.99
+          "orb": 6.67
         },
         {
           "planets": [
@@ -48134,7 +48127,7 @@
             "Rahu"
           ],
           "aspect": "Square",
-          "orb": 3.39
+          "orb": 3.06
         },
         {
           "planets": [
@@ -48142,7 +48135,7 @@
             "Ketu"
           ],
           "aspect": "Square",
-          "orb": 3.39
+          "orb": 3.06
         },
         {
           "planets": [
@@ -48155,31 +48148,31 @@
       ],
       "breadth_ratio": 0.0,
       "advancing": 0,
-      "declining": 1243,
+      "declining": 1297,
       "top_sectors": [
         {
-          "name": "Payments",
-          "cosmo_score": 68.9,
+          "name": "Emerging",
+          "cosmo_score": 53.7,
           "astro_bias": "Neutral"
         },
         {
           "name": "Meme",
-          "cosmo_score": 52.0,
+          "cosmo_score": 52.3,
           "astro_bias": "Bullish"
         },
         {
-          "name": "Emerging",
-          "cosmo_score": 45.5,
+          "name": "L2",
+          "cosmo_score": 50.4,
+          "astro_bias": "Bearish"
+        },
+        {
+          "name": "Payments",
+          "cosmo_score": 45.6,
           "astro_bias": "Neutral"
         },
         {
-          "name": "Gaming",
-          "cosmo_score": 44.8,
-          "astro_bias": "Bullish"
-        },
-        {
           "name": "AI",
-          "cosmo_score": 43.1,
+          "cosmo_score": 43.4,
           "astro_bias": "Neutral"
         }
       ],
@@ -48189,7 +48182,7 @@
         "Moon moving Leo to Virgo within 3 days",
         "Waning Gibbous - Distribution phase. Take profits.",
         "Day of Moon - favors Meme, Gaming",
-        "High funding rates: ACT, RARE, SOPH \u2014 longs crowded"
+        "High funding rates: MEME, FLOKI, ARB \u2014 longs crowded"
       ],
       "nifty50": null,
       "nifty50_change_pct": null,
