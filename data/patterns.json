@@ -1,7 +1,7 @@
 {
   "meta": {
     "date": "2026-12-31",
-    "generated_at": "2026-12-31T01:59:08Z"
+    "generated_at": "2026-12-31T09:09:48Z"
   },
   "today_conditions": {
     "sun_rashi": "Sagittarius",
@@ -21,7 +21,7 @@
     "day_ruler": "Jupiter",
     "market_direction": "Bearish",
     "volatility_bias": "Low",
-    "strongest_sector": "Payments",
+    "strongest_sector": "L2",
     "cosmo_score_bucket": "low",
     "breadth_bucket": "bear"
   },
@@ -49,7 +49,7 @@
       },
       {
         "name": "Payments",
-        "avg_score": 61.8
+        "avg_score": 61.9
       },
       {
         "name": "Emerging",
@@ -63,10 +63,10 @@
     "recurring_stocks": [],
     "moon_phase_pattern": {
       "Last Quarter": 1,
-      "Waning Gibbous": 4,
       "Full Moon": 1,
-      "First Quarter": 1,
-      "Waxing Gibbous": 2
+      "Waning Gibbous": 4,
+      "Waxing Gibbous": 2,
+      "First Quarter": 1
     }
   },
   "narratives": [
@@ -81,7 +81,7 @@
       "cosmo_score": 30.6,
       "moon_phase": "Last Quarter",
       "day_ruler": "Jupiter",
-      "strongest_sector": "Payments",
+      "strongest_sector": "L2",
       "market_direction": "Bearish",
       "outcome_accuracy": null,
       "explanation": {
@@ -120,30 +120,6 @@
       }
     },
     {
-      "date": "2026-12-29",
-      "similarity_pct": 85.7,
-      "cosmo_score": 31.8,
-      "moon_phase": "Waning Gibbous",
-      "day_ruler": "Mars",
-      "strongest_sector": "Payments",
-      "market_direction": "Bearish",
-      "outcome_accuracy": null,
-      "explanation": {
-        "similarity_pct": 85.7,
-        "matched": [
-          "Mars in Leo",
-          "Jupiter in Leo",
-          "Saturn in Pisces",
-          "Sun in Sagittarius",
-          "Mercury retrograde False"
-        ],
-        "different": [
-          "Moon phase: Waning Gibbous \u2192 now Last Quarter",
-          "Day ruler: Mars \u2192 now Jupiter"
-        ]
-      }
-    },
-    {
       "date": "2026-12-24",
       "similarity_pct": 84.8,
       "cosmo_score": 31.0,
@@ -168,12 +144,36 @@
       }
     },
     {
-      "date": "2026-12-26",
-      "similarity_pct": 82.1,
+      "date": "2026-12-29",
+      "similarity_pct": 83.0,
       "cosmo_score": 31.8,
       "moon_phase": "Waning Gibbous",
-      "day_ruler": "Saturn",
+      "day_ruler": "Mars",
       "strongest_sector": "Payments",
+      "market_direction": "Bearish",
+      "outcome_accuracy": null,
+      "explanation": {
+        "similarity_pct": 83.0,
+        "matched": [
+          "Mars in Leo",
+          "Jupiter in Leo",
+          "Saturn in Pisces",
+          "Sun in Sagittarius",
+          "Mercury retrograde False"
+        ],
+        "different": [
+          "Moon phase: Waning Gibbous \u2192 now Last Quarter",
+          "Day ruler: Mars \u2192 now Jupiter"
+        ]
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "similarity_pct": 82.1,
+      "cosmo_score": 33.2,
+      "moon_phase": "Waxing Gibbous",
+      "day_ruler": "Mercury",
+      "strongest_sector": "L2",
       "market_direction": "Bearish",
       "outcome_accuracy": null,
       "explanation": {
@@ -186,9 +186,9 @@
           "Mercury retrograde False"
         ],
         "different": [
-          "Moon phase: Waning Gibbous \u2192 now Last Quarter",
-          "Day ruler: Saturn \u2192 now Jupiter",
-          "Moon in: Cancer \u2192 now Virgo"
+          "Moon phase: Waxing Gibbous \u2192 now Last Quarter",
+          "Day ruler: Mercury \u2192 now Jupiter",
+          "Moon in: Gemini \u2192 now Virgo"
         ]
       }
     }
