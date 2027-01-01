@@ -1,105 +1,105 @@
 {
   "date": "2027-01-01",
-  "generated_at": "2027-01-01T11:39:28Z",
+  "generated_at": "2027-01-01T19:02:52Z",
   "day_ruler": "Venus",
   "moon_phase": "Last Quarter",
   "moon_phase_emoji": "\ud83c\udf17",
-  "moon_phase_angle": 289.91,
-  "ayanamsa_lahiri": 24.234284,
+  "moon_phase_angle": 293.44,
+  "ayanamsa_lahiri": 24.234295,
   "planets": {
     "Sun": {
-      "longitude": 256.5812,
+      "longitude": 256.895,
       "rashi": "Sagittarius",
       "rashi_lord": "Jupiter",
-      "degrees_in_rashi": 16.5812,
+      "degrees_in_rashi": 16.895,
       "nakshatra": "Purva Ashadha",
-      "nakshatra_pada": 1,
+      "nakshatra_pada": 2,
       "nakshatra_lord": "Venus",
       "retrograde": false,
-      "speed": 1.019322
+      "speed": 1.019356
     },
     "Moon": {
-      "longitude": 186.4928,
+      "longitude": 190.3355,
       "rashi": "Libra",
       "rashi_lord": "Venus",
-      "degrees_in_rashi": 6.4928,
-      "nakshatra": "Chitra",
-      "nakshatra_pada": 4,
-      "nakshatra_lord": "Mars",
+      "degrees_in_rashi": 10.3355,
+      "nakshatra": "Swati",
+      "nakshatra_pada": 2,
+      "nakshatra_lord": "Rahu",
       "retrograde": false,
-      "speed": 12.51911
+      "speed": 12.441532
     },
     "Mars": {
-      "longitude": 135.6909,
+      "longitude": 135.7239,
       "rashi": "Leo",
       "rashi_lord": "Sun",
-      "degrees_in_rashi": 15.6909,
+      "degrees_in_rashi": 15.7239,
       "nakshatra": "Purva Phalguni",
       "nakshatra_pada": 1,
       "nakshatra_lord": "Venus",
       "retrograde": false,
-      "speed": 0.108937
+      "speed": 0.105477
     },
     "Mercury": {
-      "longitude": 256.4473,
+      "longitude": 256.9422,
       "rashi": "Sagittarius",
       "rashi_lord": "Jupiter",
-      "degrees_in_rashi": 16.4473,
+      "degrees_in_rashi": 16.9422,
       "nakshatra": "Purva Ashadha",
-      "nakshatra_pada": 1,
+      "nakshatra_pada": 2,
       "nakshatra_lord": "Venus",
       "retrograde": false,
-      "speed": 1.606312
+      "speed": 1.608027
     },
     "Jupiter": {
-      "longitude": 122.1781,
+      "longitude": 122.1588,
       "rashi": "Leo",
       "rashi_lord": "Sun",
-      "degrees_in_rashi": 2.1781,
+      "degrees_in_rashi": 2.1588,
       "nakshatra": "Magha",
       "nakshatra_pada": 1,
       "nakshatra_lord": "Ketu",
       "retrograde": true,
-      "speed": -0.062189
+      "speed": -0.063117
     },
     "Venus": {
-      "longitude": 209.7425,
-      "rashi": "Libra",
-      "rashi_lord": "Venus",
-      "degrees_in_rashi": 29.7425,
+      "longitude": 210.0518,
+      "rashi": "Scorpio",
+      "rashi_lord": "Mars",
+      "degrees_in_rashi": 0.0518,
       "nakshatra": "Vishakha",
-      "nakshatra_pada": 3,
+      "nakshatra_pada": 4,
       "nakshatra_lord": "Jupiter",
       "retrograde": false,
-      "speed": 1.003527
+      "speed": 1.005773
     },
     "Saturn": {
-      "longitude": 344.1163,
+      "longitude": 344.1283,
       "rashi": "Pisces",
       "rashi_lord": "Jupiter",
-      "degrees_in_rashi": 14.1163,
+      "degrees_in_rashi": 14.1283,
       "nakshatra": "Uttara Bhadrapada",
       "nakshatra_pada": 4,
       "nakshatra_lord": "Saturn",
       "retrograde": false,
-      "speed": 0.038615
+      "speed": 0.039151
     },
     "Rahu": {
-      "longitude": 298.584,
+      "longitude": 298.5677,
       "rashi": "Capricorn",
       "rashi_lord": "Saturn",
-      "degrees_in_rashi": 28.584,
+      "degrees_in_rashi": 28.5677,
       "nakshatra": "Dhanishtha",
       "nakshatra_pada": 2,
       "nakshatra_lord": "Mars",
       "retrograde": true,
-      "speed": -0.052952
+      "speed": -0.052948
     },
     "Ketu": {
-      "longitude": 118.584,
+      "longitude": 118.5677,
       "rashi": "Cancer",
       "rashi_lord": "Moon",
-      "degrees_in_rashi": 28.584,
+      "degrees_in_rashi": 28.5677,
       "nakshatra": "Ashlesha",
       "nakshatra_pada": 4,
       "nakshatra_lord": "Mercury",
@@ -118,7 +118,7 @@
         "Sun",
         "Mercury"
       ],
-      "orb": 0.13
+      "orb": 0.05
     },
     {
       "planets": [
@@ -132,10 +132,18 @@
     {
       "planets": [
         "Sun",
+        "Moon"
+      ],
+      "aspect": "Sextile",
+      "orb": 6.56
+    },
+    {
+      "planets": [
+        "Sun",
         "Mars"
       ],
       "aspect": "Trine",
-      "orb": 0.89
+      "orb": 1.17
     },
     {
       "planets": [
@@ -143,31 +151,23 @@
         "Saturn"
       ],
       "aspect": "Square",
-      "orb": 2.46
+      "orb": 2.77
     },
     {
       "planets": [
         "Moon",
-        "Jupiter"
+        "Mars"
       ],
       "aspect": "Sextile",
-      "orb": 4.31
+      "orb": 5.39
     },
     {
       "planets": [
         "Moon",
-        "Rahu"
-      ],
-      "aspect": "Trine",
-      "orb": 7.91
-    },
-    {
-      "planets": [
-        "Moon",
-        "Ketu"
+        "Mercury"
       ],
       "aspect": "Sextile",
-      "orb": 7.91
+      "orb": 6.61
     },
     {
       "planets": [
@@ -175,7 +175,7 @@
         "Mercury"
       ],
       "aspect": "Trine",
-      "orb": 0.76
+      "orb": 1.22
     },
     {
       "planets": [
@@ -183,7 +183,7 @@
         "Saturn"
       ],
       "aspect": "Square",
-      "orb": 2.33
+      "orb": 2.81
     },
     {
       "planets": [
@@ -191,7 +191,7 @@
         "Venus"
       ],
       "aspect": "Square",
-      "orb": 2.44
+      "orb": 2.11
     },
     {
       "planets": [
@@ -207,7 +207,7 @@
         "Rahu"
       ],
       "aspect": "Square",
-      "orb": 1.16
+      "orb": 1.48
     },
     {
       "planets": [
@@ -215,7 +215,7 @@
         "Ketu"
       ],
       "aspect": "Square",
-      "orb": 1.16
+      "orb": 1.48
     },
     {
       "planets": [
@@ -230,12 +230,6 @@
   "upcoming_transitions": [
     {
       "planet": "Moon",
-      "from": "Libra",
-      "to": "Scorpio",
-      "within_days": 3
-    },
-    {
-      "planet": "Venus",
       "from": "Libra",
       "to": "Scorpio",
       "within_days": 3
