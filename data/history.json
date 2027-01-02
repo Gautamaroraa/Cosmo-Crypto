@@ -1,23 +1,23 @@
 {
   "meta": {
-    "generated_at": "2027-01-01T19:04:07Z",
-    "total_days": 224,
+    "generated_at": "2027-01-02T00:44:11Z",
+    "total_days": 225,
     "version": "1.0"
   },
   "statistics": {
-    "total_days": 224,
-    "days_with_outcomes": 223,
+    "total_days": 225,
+    "days_with_outcomes": 224,
     "overall_accuracy_pct": null,
     "sector_avg_scores": {
       "L1": 61.9,
-      "Payments": 60.8,
+      "Payments": 60.6,
       "DeFi": 60.3,
-      "L2": 59.7,
+      "L2": 59.6,
       "Meme": 59.5,
       "Gaming": 58.3,
       "Emerging": 57.8,
-      "Infra": 56.7,
-      "AI": 56.3
+      "Infra": 56.6,
+      "AI": 56.2
     },
     "moon_phase_accuracy": {},
     "day_ruler_accuracy": {},
@@ -26,7 +26,7 @@
       "medium": null,
       "low": null
     },
-    "generated_at": "2027-01-01T19:04:07Z"
+    "generated_at": "2027-01-02T00:44:11Z"
   },
   "anomalies": [
     {
@@ -49067,6 +49067,233 @@
         "Last Quarter - Declining energy. Reduce exposure.",
         "Day of Venus - favors Meme, Gaming",
         "High funding rates: VANA, LIT, GRIFFAIN \u2014 longs crowded"
+      ],
+      "nifty50": null,
+      "nifty50_change_pct": null,
+      "outcomes": {
+        "status": "calculated",
+        "next_date": "2027-01-02",
+        "stocks": {},
+        "accuracy_pct": null,
+        "correct_calls": 0,
+        "total_calls": 0
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "day_cosmo_score": 30.6,
+      "market_direction": "Bearish",
+      "volatility_bias": "Low",
+      "risk_level": "High",
+      "strongest_sector": "Emerging",
+      "weakest_sector": "Gaming",
+      "moon_phase": "Last Quarter",
+      "moon_phase_emoji": "\ud83c\udf17",
+      "day_ruler": "Saturn",
+      "astro_score": 37,
+      "retrograde_planets": [
+        "Jupiter",
+        "Rahu",
+        "Ketu"
+      ],
+      "planets": {
+        "Sun": {
+          "rashi": "Sagittarius",
+          "nakshatra": "Purva Ashadha",
+          "retrograde": false
+        },
+        "Moon": {
+          "rashi": "Libra",
+          "nakshatra": "Swati",
+          "retrograde": false
+        },
+        "Mars": {
+          "rashi": "Leo",
+          "nakshatra": "Purva Phalguni",
+          "retrograde": false
+        },
+        "Mercury": {
+          "rashi": "Sagittarius",
+          "nakshatra": "Purva Ashadha",
+          "retrograde": false
+        },
+        "Jupiter": {
+          "rashi": "Leo",
+          "nakshatra": "Magha",
+          "retrograde": true
+        },
+        "Venus": {
+          "rashi": "Scorpio",
+          "nakshatra": "Vishakha",
+          "retrograde": false
+        },
+        "Saturn": {
+          "rashi": "Pisces",
+          "nakshatra": "Uttara Bhadrapada",
+          "retrograde": false
+        },
+        "Rahu": {
+          "rashi": "Capricorn",
+          "nakshatra": "Dhanishtha",
+          "retrograde": true
+        },
+        "Ketu": {
+          "rashi": "Cancer",
+          "nakshatra": "Ashlesha",
+          "retrograde": true
+        }
+      },
+      "conjunctions": [
+        {
+          "planets": [
+            "Sun",
+            "Mercury"
+          ],
+          "orb": 0.19
+        },
+        {
+          "planets": [
+            "Jupiter",
+            "Ketu"
+          ],
+          "orb": 3.59
+        }
+      ],
+      "aspects": [
+        {
+          "planets": [
+            "Sun",
+            "Moon"
+          ],
+          "aspect": "Sextile",
+          "orb": 3.87
+        },
+        {
+          "planets": [
+            "Sun",
+            "Mars"
+          ],
+          "aspect": "Trine",
+          "orb": 1.39
+        },
+        {
+          "planets": [
+            "Sun",
+            "Saturn"
+          ],
+          "aspect": "Square",
+          "orb": 3.0
+        },
+        {
+          "planets": [
+            "Moon",
+            "Mars"
+          ],
+          "aspect": "Sextile",
+          "orb": 2.48
+        },
+        {
+          "planets": [
+            "Moon",
+            "Mercury"
+          ],
+          "aspect": "Sextile",
+          "orb": 4.05
+        },
+        {
+          "planets": [
+            "Mars",
+            "Mercury"
+          ],
+          "aspect": "Trine",
+          "orb": 1.57
+        },
+        {
+          "planets": [
+            "Mercury",
+            "Saturn"
+          ],
+          "aspect": "Square",
+          "orb": 3.18
+        },
+        {
+          "planets": [
+            "Jupiter",
+            "Venus"
+          ],
+          "aspect": "Square",
+          "orb": 1.85
+        },
+        {
+          "planets": [
+            "Jupiter",
+            "Rahu"
+          ],
+          "aspect": "Opposition",
+          "orb": 3.59
+        },
+        {
+          "planets": [
+            "Venus",
+            "Rahu"
+          ],
+          "aspect": "Square",
+          "orb": 1.73
+        },
+        {
+          "planets": [
+            "Venus",
+            "Ketu"
+          ],
+          "aspect": "Square",
+          "orb": 1.73
+        },
+        {
+          "planets": [
+            "Rahu",
+            "Ketu"
+          ],
+          "aspect": "Opposition",
+          "orb": 0.0
+        }
+      ],
+      "breadth_ratio": 0.0,
+      "advancing": 0,
+      "declining": 1302,
+      "top_sectors": [
+        {
+          "name": "Emerging",
+          "cosmo_score": 54.4,
+          "astro_bias": "Neutral"
+        },
+        {
+          "name": "AI",
+          "cosmo_score": 49.1,
+          "astro_bias": "Neutral"
+        },
+        {
+          "name": "Infra",
+          "cosmo_score": 48.5,
+          "astro_bias": "Bearish"
+        },
+        {
+          "name": "L2",
+          "cosmo_score": 41.4,
+          "astro_bias": "Bearish"
+        },
+        {
+          "name": "Payments",
+          "cosmo_score": 38.7,
+          "astro_bias": "Neutral"
+        }
+      ],
+      "top_stocks": [],
+      "key_signals": [
+        "Retrograde: Jupiter, Rahu, Ketu",
+        "Moon moving Libra to Scorpio within 3 days",
+        "Last Quarter - Declining energy. Reduce exposure.",
+        "Day of Saturn - favors Infra, L2",
+        "High funding rates: COOKIE, COAI, SOLV \u2014 longs crowded"
       ],
       "nifty50": null,
       "nifty50_change_pct": null,
